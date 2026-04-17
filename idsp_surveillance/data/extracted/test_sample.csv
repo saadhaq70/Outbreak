@@ -1,0 +1,7 @@
+state,district,disease,cases,deaths,year,week,outbreak_start_date,reporting_date
+Maharashtra,Mumbai,Acute Diarrheal Disease,100,0,2020,10,15-03-2020,20-03-2020
+maharastra,Pune,add,45+,1,2020,11,22-03-2020,25-03-2020
+Delhi,New Delhi,Dengue,~200,5,2021,12,01-04-2021,05-04-2021
+delhi,South Delhi,dengue fever,150,0,2021,13,,08-04-2021
+Karnataka,Bangalore,Chickenpox,50,0,2022,14,10-04-2022,15-04-2022
+karnataka,Mysore,chicken pox,30,,2022,15,17-04-2022,20-04-2022

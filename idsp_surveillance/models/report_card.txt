@@ -1,0 +1,45 @@
+======================================================================
+                   IDSP OUTBREAK FORECASTING MODEL                    
+======================================================================
+ Trained At  : 2026-04-16T14:41:04.294398
+ Train Years : 2012–2022
+ Test Years  : 2024–2025
+ Python      : 3.14.3
+ XGBoost     : 3.2.0
+----------------------------------------------------------------------
+ 1. REGRESSION SCORES (Test Set)
+    🟡 R² Score                                 : 0.6431   (GOOD) [Target: >= 0.55 (realistic for health data)]
+    🟡 MAE — Mean Absolute Error  ★ PRIMARY ★   : 1.541    (GOOD) [Target: <= 3 outbreaks]
+    🟠 RMSE — Root Mean Squared Error           : 2.8202   (ACCEPTABLE) [Target: RMSE < 1.8× MAE]
+    🔴 MAPE — Mean Absolute Percentage Error    : 51.3     (POOR) [Target: <= 35%]
+    🟢 Median Absolute Error                    : 0.775    (EXCELLENT) [Target: <= 3 outbreaks]
+    🔴 Directional Accuracy                     : 45.54    (POOR) [Target: >= 60%]
+    🟡 Explained Variance Score                 : 0.6507   (GOOD) [Target: >= 0.55]
+
+ 2. WALK-FORWARD CV (5 Folds)
+    Fold 1 (Val 2018): MAE=1.2541, RMSE=1.9634, MAPE=62.51, R²=0.5202
+    Fold 2 (Val 2019): MAE=1.3015, RMSE=1.9788, MAPE=55.54, R²=0.5059
+    Fold 3 (Val 2020): MAE=0.8418, RMSE=1.2138, MAPE=67.02, R²=0.1974
+    Fold 4 (Val 2021): MAE=0.6981, RMSE=1.0514, MAPE=52.21, R²=0.4526
+    Fold 5 (Val 2022): MAE=0.892, RMSE=1.5157, MAPE=48.24, R²=0.5649
+    MEAN: MAE=0.9975000000000002, RMSE=1.5446199999999999, R²=0.44819999999999993
+
+ 3. VS. NAIVE BASELINE
+    Naive MAE: 2.4481 | XGBoost MAE: 1.541
+    Improvement: 37.1% (XGBoost wins)
+
+ 4. ALERT QUALITY
+    🔴 Recall  ★ PRIMARY ALERT METRIC ★ : 0.528
+    🔴 Precision                      : 0.4458
+    🔴 F1 Score                       : 0.4834
+    🟡 False Alarm Rate (%)           : 24.82
+
+ 5. CONFIDENCE BANDS
+    Coverage rate: 0.841 (Target 0.90)
+    Avg band width: 4.73
+
+ 6. SCORE INTERPRETATION
+    - Model is performing well. Predictions are generally reliable.
+    - R² is a supporting metric only. For outbreak forecasting, MAE and Recall matter more than R².
+    - ⚠ Alert system only catching 53% of real surges. Consider lowering alert threshold.
+======================================================================

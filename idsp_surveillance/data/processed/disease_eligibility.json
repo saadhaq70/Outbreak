@@ -1,0 +1,23 @@
+{
+  "Acute Diarrheal Disease": true,
+  "Acute Flaccid Paralysis": false,
+  "Acute Respiratory Infection": false,
+  "Chickenpox": true,
+  "Chikungunya": true,
+  "Cholera": true,
+  "Dengue": true,
+  "Diphtheria": true,
+  "Encephalitis": true,
+  "Fever of Unknown Origin": false,
+  "Food Poisoning": true,
+  "Hepatitis": true,
+  "Influenza": true,
+  "Leptospirosis": true,
+  "Malaria": true,
+  "Measles": true,
+  "Meningitis": false,
+  "Other": true,
+  "Pertussis": false,
+  "Scrub Typhus": true,
+  "Typhoid": true
+}

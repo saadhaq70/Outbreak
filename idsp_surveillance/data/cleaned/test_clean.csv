@@ -1,0 +1,7 @@
+state,district,disease,cases,deaths,year,week,outbreak_start_date,reporting_date,disease_normalized,state_normalized,cases_clean,deaths_clean,outbreak_start_date_clean,reporting_date_clean
+Delhi,New Delhi,Dengue,~200,5.0,2021,12,01-04-2021,05-04-2021,Dengue,Delhi,200,50.0,2021-04-01,2021-04-05
+Karnataka,Bangalore,Chickenpox,50,0.0,2022,14,10-04-2022,15-04-2022,Chickenpox,Karnataka,50,0.0,2022-04-10,2022-04-15
+maharastra,Pune,add,45+,1.0,2020,11,22-03-2020,25-03-2020,Acute Diarrheal Disease,Arunachal Pradesh,45,10.0,2020-03-22,2020-03-25
+karnataka,Mysore,chicken pox,30,,2022,15,17-04-2022,20-04-2022,Chickenpox,Karnataka,30,,2022-04-17,2022-04-20
+delhi,South Delhi,dengue fever,150,0.0,2021,13,,08-04-2021,Dengue,Delhi,150,0.0,,2021-04-08
+Maharashtra,Mumbai,Acute Diarrheal Disease,100,0.0,2020,10,15-03-2020,20-03-2020,Acute Diarrheal Disease,Maharashtra,100,0.0,2020-03-15,2020-03-20

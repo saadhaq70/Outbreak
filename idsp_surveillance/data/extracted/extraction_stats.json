@@ -1,0 +1,12 @@
+{
+  "total_pdfs": 730,
+  "successful": 727,
+  "failed": 3,
+  "total_rows": 24727,
+  "timestamp": "2026-04-16T14:02:47.520618",
+  "output_path": "data\\extracted\\raw_extracted.csv",
+  "dataframe_shape": [
+    24727,
+    15
+  ]
+}

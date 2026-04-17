@@ -1,0 +1,26 @@
+2026-04-16 12:15:27,355 - INFO - Found 730 PDF files to process
+2026-04-16 12:42:04,833 - INFO - Found 730 PDF files to process
+2026-04-16 13:06:40,480 - INFO - Extraction completed:
+2026-04-16 13:06:40,481 - INFO -   PDFs: 730/730 successful
+2026-04-16 13:06:40,481 - INFO -   Rows extracted: 144991
+2026-04-16 13:06:40,481 - INFO -   DataFrame shape: (144991, 55)
+2026-04-16 13:06:40,481 - INFO -   Raw data saved to: data\extracted\raw_extracted.csv
+2026-04-16 13:06:40,481 - INFO -   Stats saved to: data\extracted\extraction_stats.json
+2026-04-16 13:28:40,321 - INFO - Found 730 PDF files to process
+2026-04-16 13:35:34,640 - INFO - Found 52 PDF files to process
+2026-04-16 13:36:46,379 - INFO - Extraction completed:
+2026-04-16 13:36:46,380 - INFO -   PDFs: 52/52 successful
+2026-04-16 13:36:46,380 - INFO -   Rows extracted: 1652
+2026-04-16 13:36:46,380 - INFO -   DataFrame shape: (1652, 15)
+2026-04-16 13:36:46,380 - INFO -   Raw data saved to: data\extracted\raw_extracted.csv
+2026-04-16 13:36:46,380 - INFO -   Stats saved to: data\extracted\extraction_stats.json
+2026-04-16 13:38:04,882 - INFO - Found 730 PDF files to process
+2026-04-16 13:51:18,696 - WARNING - No rows extracted from data/raw\2020\week_13.pdf
+2026-04-16 13:51:36,859 - WARNING - No rows extracted from data/raw\2020\week_38.pdf
+2026-04-16 13:51:37,020 - WARNING - No rows extracted from data/raw\2020\week_39.pdf
+2026-04-16 14:02:47,521 - INFO - Extraction completed:
+2026-04-16 14:02:47,521 - INFO -   PDFs: 727/730 successful
+2026-04-16 14:02:47,521 - INFO -   Rows extracted: 24727
+2026-04-16 14:02:47,521 - INFO -   DataFrame shape: (24727, 15)
+2026-04-16 14:02:47,522 - INFO -   Raw data saved to: data\extracted\raw_extracted.csv
+2026-04-16 14:02:47,522 - INFO -   Stats saved to: data\extracted\extraction_stats.json

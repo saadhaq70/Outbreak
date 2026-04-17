@@ -1,0 +1,17 @@
+{
+  "Acute Diarrheal Disease": 0,
+  "Chickenpox": 1,
+  "Chikungunya": 2,
+  "Cholera": 3,
+  "Dengue": 4,
+  "Diphtheria": 5,
+  "Encephalitis": 6,
+  "Food Poisoning": 7,
+  "Hepatitis": 8,
+  "Influenza": 9,
+  "Leptospirosis": 10,
+  "Malaria": 11,
+  "Measles": 12,
+  "Other": 13,
+  "Typhoid": 14
+}

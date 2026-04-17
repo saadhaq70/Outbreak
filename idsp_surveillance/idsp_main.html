@@ -1,0 +1,745 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html id="mohfw" xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en" dir="ltr">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta name="title" content="Weekly Outbreaks :: Integrated Disease Surveillance Programme (IDSP)"/>
+<meta name="keywords" content="Ministry of Health & Family Welfare-Government of India, Department, Health, Government, Govt, India, Delhi, Family, Welfare, Child, Mother, Disease, Heart, Eye, Ear, Blind"/>
+<meta name="description" content="Ministry of Health & Family Welfare-Government of India"/>
+<meta name="author" content="Ministry of Health & Family Welfare-Government of India"/>
+<title>Weekly Outbreaks :: Integrated Disease Surveillance Programme(IDSP)</title>
+<link rel="shortcut icon" type="image/x-icon" href="images/favicon.gif"/>
+
+<!--[if IE 7 ]>
+<style type="text/css">
+html{overflow-x: hidden;}
+.topsearchmain{
+width:90% !important;
+}
+
+#float_bottom_left {
+    position: fixed;
+    z-index: 50;
+    bottom: 240px;
+    left: 100px;
+    clip: inherit;
+}
+
+#close {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+}
+</style>
+<![endif]-->
+<link type="text/css" rel="stylesheet" href="bluetheme.css"/>
+<link type="text/css" rel="stylesheet" href="disabled.css"/>
+<link type="text/css" rel="stylesheet" href="printcontent.css" media="print"/>
+<link type="text/css" href="css/jquery.ui.all.css" rel="stylesheet"/>
+<link href="css/custom_result.css" rel="stylesheet" type="text/css"/>
+
+<script type="text/javascript" src="js/Validation.js"></script>
+<script type="text/javascript" src="js/jquery-1.4.4.js"></script>
+<script type="text/javascript" src="js/jquery1.9.0.js"></script>
+<script type="text/javascript">  var Js190 = jQuery.noConflict(true);</script>
+<!--NIC Search-->
+<script type="text/javascript" src="js/jquery.ui.core.js"></script>
+<script type="text/javascript" src="js/custom_result.js"></script>
+<script type="text/javascript" src="js/jquery.ui.widget.js"></script>
+<script type="text/javascript" src="js/jquery.ui.autocomplete.js"></script>
+<script type="text/javascript" src="js/jquery.ui.position.js"></script>
+<script  type="text/javascript" src="js/auto.js"> </script>
+<!-- Footer Slider-->
+<script type="text/javascript" src="js/amazon_scroller.js"></script>
+<script type="text/javascript" src="js/marquee.js"></script>
+<script type="text/javascript">
+			Js190(document).ready(function() {
+			// validate feedback form start
+									//end validate feedback form here
+    // not apply css of without js
+	$("div").removeClass("withoutjs");$("a").removeClass("withjsgallery");$(".displayNone").css("display","none");$("#frm").attr("autocomplete","off");
+ 	Js190(".amazon_scroller").amazon_scroller({scroller_title_show:"disable",scroller_time_interval:"5000",scroller_window_background_color:"#ffffff",scroller_window_padding:"10",scroller_border_size:"0",scroller_border_color:"#000",scroller_images_width:"173.5",scroller_images_height:"10%",scroller_title_size:"0",scroller_title_color:"black",scroller_show_count:"5",directory:"images"});
+				Js190(".printfriendly a").click(function() {
+								$("link").attr("href",$(this).attr('rel'));
+								return false;
+				});
+			});
+			$(document).bind("keydown",function(e){
+				var t=e.keyCode?e.keyCode:e.which;
+				if(e.ctrlKey){
+					if(e.keyCode==80){
+						$( "a.divmain" ).next().addClass("mainslideshowimage");
+						$( "a.divmain img" ).hide();
+						$( ".mainslideshowimage img" ).show();
+						$("link").attr("href",$(".printfriendly a").attr("rel"));
+						$("#style-normal").css("");
+						//$(".pause a" ).trigger('click');
+						window.print()
+					}
+				}
+			});
+			$(document).ready(function() {
+				Js190('body').css('font-size','100%');
+				Js190('.contentmain1').css('color','#000000');
+				Js190('.contentmain1').css('background-color','#ffffff');
+				Js190('.contentmain1 a').css('color','blue');
+				Js190('.contentmain1 a:hover').css('color','blue');
+			});
+			$(document).ready(function() {
+			Js190("#q").keyup(function() {
+				 if(event.keyCode==13){
+					modifySettings('q');
+				}
+			});
+			Js190("#searchbtn").click(function() {
+					modifySettings('q');
+			});
+			});
+			// Horizantal Marquee Start
+			Js190(document).ready(function() {
+			if( Js190("#js_Notification li").length > 1){
+		var $mq = Js190('.marquee').marquee({
+		speed: 20000,
+		gap: 0,
+		duplicated: false,
+		pauseOnHover: true
+		});
+	$(".btnMPause").toggle(function(){
+		$(this).addClass('play');
+		//$(this).text('Play');
+		$('#control').attr('alt','Start');
+		$('#control').attr('title','Start');
+		$('#control').attr('src','images/blue-start.png');
+		$mq.marquee('pause');
+	},function(){
+		$(this).removeClass('play');
+		//$(this).text('Pause');
+		$('#control').attr('alt','Stop');
+		$('#control').attr('title','Stop');
+		$('#control').attr('src','images/blue-stop.png');
+		$mq.marquee('resume');
+		return false;
+	});}
+			});
+			//<![CDATA[
+		    // Horizantal Marquee End
+			// Vertical Marquee Start
+			Js190(document).ready(function() {
+				var newsstop=0;
+				Js190("#newsmarquee").bind("mouseover",function() {
+					if(newsstop==0){copyspeed=pausespeed;}
+				});
+				Js190("#newsmarquee").bind("mouseout",function() {
+					if(newsstop==0){copyspeed=marqueespeed;}
+				});
+				Js190("#newscontrol").click(function() {
+					var currstatus=$("#newscontrol").attr("alt");
+					if(currstatus=="Stop"){
+						newsstop=1;
+						copyspeed=pausespeed
+						Js190('#newscontrol').attr('alt','Start');
+						Js190('#newscontrol').attr('title','Start');
+						Js190('#newscontrol').attr('src','images/blue-start.png');
+					}else{
+						newsstop=0;
+						copyspeed=marqueespeed
+						Js190('#newscontrol').attr('alt','Stop');
+						Js190('#newscontrol').attr('title','Stop');
+						Js190('#newscontrol').attr('src','images/blue-stop.png');
+					}
+			});
+								Js190("a").click(function(e){
+					 e.preventDefault();
+					 var url=Js190(this).attr('href');
+					 var exturl=Js190(this).attr('id');
+					 var urlpage=url.split("?");
+					 var ext=urlpage[0].substr(urlpage[0].length-3);
+					 if(isExternal(url)==true && confirm("You are being redirected to external link.")==true){
+							window.open(url,"_blank");
+					 }else if(urlpage[0]=="showlink.php" && exturl!=null && isExternal(exturl)==true){
+					 	if(confirm("You are being redirected to external link.")==true){
+							window.open(url,"_blank");
+					 	}
+					 }else if(urlpage[0]=="showlink.php" && exturl==null){
+					 	window.location.href=url;
+					 }else if(urlpage[0]=="showlink.php"){
+					 	window.location.href=url;
+					 }else if(ext=="pdf" || urlpage[0]=="showfile.php"){
+					 	window.open(url,"_blank");
+					 }else if(isExternal(url)==false){
+					 		window.location.href=url;
+					 }
+				});
+						});
+			function isExternal(url) {
+						var match = url.match(/^([^:\/?#]+:)?(?:\/\/([^\/?#]*))?([^?#]+)?(\?[^#]*)?(#.*)?/);
+						if (typeof match[1] === "string" && match[1].length > 0 && match[1].toLowerCase() !== location.protocol) return true;
+						if (typeof match[2] === "string" && match[2].length > 0 && match[2].replace(new RegExp(":("+{"http:":80,"https:":443}[location.protocol]+")?$"), "") !== location.host) return true;
+						return false;
+			}
+			// Vertical Marquee End
+			//]]>
+			function rdo_act1(id){
+				if(id=="1")
+					document.getElementById('repval').style.display="block";
+				else
+					document.getElementById('repval').style.display="none";
+					document.getElementById('days').value="";
+			}
+			function mywin(winname,val){
+			    window.open(val,winname,"status=1,scrollbars=1,width=500,height=500,resizable");
+  			}
+//<![CDATA[
+settings = new Array();
+settings["searchServer"] = "http://goisas.nic.in";
+settings["textBoxId"] = "q";
+settings["callBackFunction"]="callBack";
+loadSuggestionControls(settings);
+function callBack()
+{
+	settings["q"]=document.getElementById('q').value;
+	settings["count"] = "10";
+	settings["site"] = "idsp.nic.in";
+	loadResultControls(settings);
+}
+settings = new Array();
+settings["searchServer"] = "http://goisas.nic.in";
+settings["textBoxId"] = "q";
+settings["q"]="";
+settings["site"] = "idsp.nic.in";
+loadResultControls(settings);
+function modifySettings(key1)
+{
+	 if(document.getElementById('q').value != null){
+	 	$('.contentmain1').hide();
+		$('.contentmain').hide();
+		$('#result_area').remove();
+		$('.leftbar').after('<div id="result_area" align="left"></div>');
+		$("#result_area").show();
+		 settings[key1]=document.getElementById('q').value;
+		 settings["count"] = "10";
+		 settings["site"] = "idsp.nic.in";
+		 loadResultControls(settings);
+	 }
+}
+function redirectcheck(host,url){
+	if(host=="www.idsp.gov.in" || host=="idsp.gov.in" || host=="www.idsp.nic.in" || host=="idsp.nic.in"){
+		window.location.href=url;
+	}else{
+		if(confirm("We are redirecting extranal domain")==true){
+			 window.open(url,"_blank");
+		}
+	}
+}
+/*Dropdown Menu*/
+function dropdown(dropdownId,hoverClass,mouseOffDelay){if(dropdown=document.getElementById(dropdownId)){var listItems=dropdown.getElementsByTagName("li");for(var i=0;i<listItems.length;i++){listItems[i].onmouseover=function(){this.className=addClass(this)};listItems[i].onmouseout=function(){var that=this;setTimeout(function(){that.className=removeClass(that)},mouseOffDelay);this.className=that.className};var anchor=listItems[i].getElementsByTagName("a");anchor=anchor[0];anchor.onfocus=function(){tabOn(this.parentNode)};anchor.onblur=function(){tabOff(this.parentNode)}}}function tabOn(li){if(li.nodeName=="LI"){li.className=addClass1(li);tabOn(li.parentNode.parentNode)}}function tabOff(li){if(li.nodeName=="LI"){li.className=removeClass1(li);tabOff(li.parentNode.parentNode)}}function addClass1(li){return li.className+" "+"focus"}function removeClass1(li){return li.className.replace("focus","")}function addClass(li){return li.className+" "+hoverClass}function removeClass(li){return li.className.replace(hoverClass,"")}}function buildmenu(){var $mainmenu=$("#mainNav ul")&&$("#nav li");var $headers=$mainmenu.find("ul").parent();$($headers).hover(function(e){$(this).children("a:eq(0)").addClass("selected");$("#nav li").removeClass("focus")},function(e){$(this).children("a:eq(0)").removeClass("selected");$("#nav li").removeClass("focus")})}var ww;var adjustMenu=function(){if(ww<=800){$("#nav li").removeClass("hover");if(!$(".toggleMenu").hasClass("active"))$("#nav").hide();else $("#nav").show();$("#nav li").unbind("mouseenter mouseleave");$("#nav li.parent .menuIcon").unbind("click").bind("click touchstart",function(e){e.preventDefault();$(this).toggleClass("active");$(this).parent("li").toggleClass("resHover")})}else if(ww>800){$("#nav li").removeClass("resHover");$("#nav").show();buildmenu()}};
+/*Navigation */
+if( $("#nav").length) {
+			$(".toggleMenu").click(function(e) {
+				e.preventDefault();
+				$(this).toggleClass("active");
+				$("#nav").slideToggle();
+				$("#nav li").removeClass("resHover")
+				$(".resIcon").removeClass("active")
+				return false;
+			});
+			$("#nav li a").each(function() {
+				if ($(this).next().length) {
+					$(this).parent().addClass("parent");
+				};
+			})
+			$("#nav li.parent").each(function () {
+				if ($(this).has(".menuIcon").length <= 0) $(this).append('<i class="menuIcon">&nbsp;</i>')
+			});
+			dropdown('nav', 'hover', 1);
+			adjustMenu();
+		}
+$(document).ready(function()
+{
+	$(".css3menu1").accessibleDropDown();
+});
+$.fn.accessibleDropDown = function ()
+{
+	var el = $(this);
+	/* Setup dropdown menus for IE 6 */
+	$("li", el).mouseover(function() {
+		$(this).addClass("hover");
+	}).mouseout(function() {
+		$(this).removeClass("hover");
+	});
+	/* Make dropdown menus keyboard accessible */
+	$("a", el).focus(function() {
+		$(this).parents("li").addClass("hover");
+	}).blur(function() {
+		$(this).parents("li").removeClass("hover");
+	});
+}
+//]]>
+</script>
+
+</head>
+<body style="margin: 0px;" class="body_default_background noJS">
+<div style="padding-bottom: 1px;"><img src="images/header_flag_1.png" width="100%"></div>
+<div class="big-wrapper">
+<div class="container">
+       <div class="header1"><div class="up">
+<div class="skipbox">
+<div class="lefttopskip">
+	<a class="mainlink fontsize_12" title="Skip Navigation" href="#maincont">Skip Navigation</a>
+</div>
+<div class="lefttopfont">
+<a class="mainlink resizefont" title="Increase Font Size" href="http://https://www.idsp.mohfw.gov.in/index4.php?lang=1&amp;level=0&amp;linkid=406&amp;lid=3689&amp;font=Increase"><img alt="Increase Font Size" src="images/increase-font-icon.gif" class="vertical_align_middle"/></a>
+<a class="mainlink resizefont" title="Normal Font Size" href="http://https://www.idsp.mohfw.gov.in/index4.php?lang=1&amp;level=0&amp;linkid=406&amp;lid=3689&amp;font=Normal"><img alt="Normal Font Size" src="images/normal-font-icon.gif" class="vertical_align_middle"/></a>
+<a class="mainlink resizefont" title="Decrease Font Size" href="http://https://www.idsp.mohfw.gov.in/index4.php?lang=1&amp;level=0&amp;linkid=406&amp;lid=3689&amp;font=Decrease"><img alt="Decrease Font Size" src="images/decrease-font-icon.gif" class="vertical_align_middle"/></a>
+</div>
+<div class="lefttoptheme fontsize_12">
+<span>Theme</span>
+<a class="mainlink resizefont" title="Blue Theme" href="http://https://www.idsp.mohfw.gov.in/index4.php?lang=1&amp;level=0&amp;linkid=406&amp;lid=3689&amp;theme=Blue"><img alt="Blue Theme" src="images/small-blue.png" class="vertical_align_middle"/></a>
+<a class="mainlink resizefont" title="Green Theme" href="http://https://www.idsp.mohfw.gov.in/index4.php?lang=1&amp;level=0&amp;linkid=406&amp;lid=3689&amp;theme=Green"><img alt="Green Theme" src="images/small-green.png" class="vertical_align_middle"/></a>
+<a class="mainlink resizefont" title="Cream Theme" href="http://https://www.idsp.mohfw.gov.in/index4.php?lang=1&amp;level=0&amp;linkid=406&amp;lid=3689&amp;theme=Cream"><img alt="Cream Theme" src="images/small-cream.png" class="vertical_align_middle"/></a>
+<a class="mainlink resizefont" title="Brown Theme" href="http://https://www.idsp.mohfw.gov.in/index4.php?lang=1&amp;level=0&amp;linkid=406&amp;lid=3689&amp;theme=Brown"><img alt="Brown Theme" src="images/small-brown.png" class="vertical_align_middle"/></a>
+
+<img src="images/screen.png" alt="Screen Reader Access" class="vertical_align_middle screen_reader_access"/>
+<a class="mainlink resizefont" title="Screen Reader Access" href="index1.php?lang=1&level=0&linkid=422&lid=3710">Screen Reader Access</a>
+<a class="mainlink resizefont" title="Standard View" href="http://https://www.idsp.mohfw.gov.in/index4.php?lang=1&amp;level=0&amp;linkid=406&amp;lid=3689&amp;Background=Light"><img alt="Standard View" src="images/a-light.gif" class="vertical_align_middle"/></a>
+<a class="mainlink resizefont" title="High Contrast View" href="http://https://www.idsp.mohfw.gov.in/index4.php?lang=1&amp;level=0&amp;linkid=406&amp;lid=3689&amp;Background=Dark"><img alt="High Contrast View" src="images/a-dark.gif" class="vertical_align_middle"/></a>
+
+<!-- Hindi Section in comments -->
+<!--
+<a class="mainlink resizefont" title="" href=""></a>-->
+<!-- End Hindi Section in comments -->
+</div>
+</div>
+<div class="top_second_half">
+<a class="mainlink resizefont" title="Twitter" target="_blank" href="https://twitter.com/"><img src="images/t.png" border="0" width="24" alt="Twitter" title="Twitter" class="vertical_align_middle"/></a>
+<a class="mainlink resizefont" title="Youtube" target="_blank" href="https://www.youtube.com/"><img src="images/y.png" border="0" width="24" alt="Youtube" title="Youtube" class="vertical_align_middle"/></a>
+<a class="mainlink resizefont" title="Flickr" target="_blank" href="https://www.flickr.com/"><img src="images/fl.jpg" border="0" width="24" alt="Flickr" title="Flickr" class="vertical_align_middle"/></a>
+</div>
+<div class="toprightmenu fontsize_12">
+			<div class="toprightmenusub">
+			<div class="feedback fontsize_12"><span class="feedback fontsize_12">&nbsp;</span><a class="mainlink" title="Feedback" href="feedback.php?lang=1">Feedback</a>&nbsp;</div>
+			<div class="feedback fontsize_12"><span class="sitemap">&nbsp;</span><a class="mainlink" title="Sitemap" href="sitemap.php?lang=1">Sitemap</a>&nbsp;</div>
+			<div class="feedback fontsize_12"><span class="help">&nbsp;</span><a class="mainlink" title="HELP" href="index1.php?lang=1&level=0&linkid=421&lid=3712" >HELP</a>&nbsp;</div>
+			<div class="feedback searchboxmargine" >
+			<div class="topsearchmain">
+			<div class="searchtxt">
+			<input title="Search" type="text" name="q" id="q" class="searchtxttxt" accesskey="s"/>
+			</div>
+			<div class="searchbtn">
+			<button class="searchbtnbtn" type="submit" name="Update" id="searchbtn"></button>
+			</div>
+			</div>
+</div>
+</div>
+</div>
+</div>
+<div id="header" class="header" title="Integrated Disease Surveillance Programme (IDSP) - Government of India"><img title="Integrated Disease Surveillance Programme (IDSP) - Government of India" alt="Integrated Disease Surveillance Programme (IDSP) - Government of India" src="images/blue-header.png" width="100%"/></div>
+<div id="printheader" class="header" title="Integrated Disease Surveillance Programme (IDSP) - Government of India">
+	<div class="ashoklogo">
+	<img src="images/govofinlogo.jpg" width="75" height="95" alt="Integrated Disease Surveillance Programme (IDSP) - Government of India" title="Integrated Disease Surveillance Programme (IDSP) - Government of India"/>
+    </div>
+	<div class="departmenttitle">
+		<span class="govofin">Government of India</span>
+		<span class="mohfw">Integrated Disease Surveillance Programme (IDSP)</span>
+		<span class="departofmohfw">Department of Health &amp; Family Welfare</span>
+	</div>
+	<div style="width:100%;height:2px;">
+	<img src="images/black-line-small.jpg" width="100%" height="2" alt="Integrated Disease Surveillance Programme (IDSP) - Government of India" title="Integrated Disease Surveillance Programme (IDSP) - Government of India"/>
+    </div>
+</div>
+</div>
+       <div class="urlbar"><ul id="nav" class="cf">
+
+
+<li class="menubar_1"><a href="index.php" title="Home (Alt + Shift + a)" accesskey="a">Home</a>
+
+
+
+
+                        	          </li>
+
+
+
+              		<li class="menubar_2"><a title="About IDSP (Alt + Shift + b)" href="index4.php?lang=1&amp;level=0&amp;linkid=313&amp;lid=1592" accesskey="b">About IDSP</a>
+
+	            	<ul class="" >
+	            	<li ><a  title="Mission" href="index1.php?lang=1&amp;level=1&amp;sublinkid=5778&amp;lid=3707" >Mission</a></li>
+
+<li ><a  title="Diseases under Surveillance" href="index1.php?lang=1&amp;level=1&amp;sublinkid=5985&amp;lid=3925" >Diseases under Surveillance</a></li>
+
+<li ><a  title="Brief History" href="index1.php?lang=1&amp;level=1&amp;sublinkid=5768&amp;lid=3697" >Brief History</a></li>
+
+<li ><a  title="Mandate/ Objectives" href="index1.php?lang=1&amp;level=1&amp;sublinkid=5772&amp;lid=3698" >Mandate/ Objectives</a></li>
+
+<li ><a  title="IDSP Milestones" href="index1.php?lang=1&amp;level=1&amp;sublinkid=5770&amp;lid=3699" >IDSP Milestones</a></li>
+
+<li ><a  title="Organisation Structure" href="index1.php?lang=1&amp;level=1&amp;sublinkid=5771&amp;lid=3700" >Organisation Structure</a></li>
+
+<li ><a  title="IDSP Achievements" href="index1.php?lang=1&amp;level=1&amp;sublinkid=5769&amp;lid=3701" >IDSP Achievements</a></li>
+
+	            	            </ul>
+	            	          
+
+
+                        	          </li>
+
+
+
+              		<li class="menubar_3"><a title="Director’s Message (Alt + Shift + c)" href="index4.php?lang=1&amp;level=0&amp;linkid=404&amp;lid=3688" accesskey="c">Director’s Message</a>
+
+
+
+                        	          </li>
+
+
+
+              <li class="menubar_4"><a href="https://ncdc.gov.in/" title="MonkeyPox (Alt + Shift + d)" target="_blank" accesskey="d">MonkeyPox</a>
+
+
+
+                        	          </li>
+
+
+
+              		<li class="menubar_5"><a title="Weekly Outbreaks (Alt + Shift + e)" href="index4.php?lang=1&amp;level=0&amp;linkid=406&amp;lid=3689" accesskey="e">Weekly Outbreaks</a>
+
+
+
+                        	          </li>
+
+
+
+              		<li class="menubar_6"><a title="Disease Alert (Alt + Shift + f)" href="index4.php?lang=1&amp;level=0&amp;linkid=427&amp;lid=3780" accesskey="f">Disease Alert</a>
+
+	            	<ul class="" >
+	            	<li ><a  title="Disease Alert 2016" href="index1.php?lang=1&amp;level=1&amp;sublinkid=5922&amp;lid=3885" >Disease Alert 2016</a></li>
+
+<li ><a  title="Disease Alert 2017" href="index1.php?lang=1&amp;level=1&amp;sublinkid=5935&amp;lid=3886" >Disease Alert 2017</a></li>
+
+<li ><a  title="Disease Alert 2018" href="index1.php?lang=1&amp;level=1&amp;sublinkid=6008&amp;lid=3942" >Disease Alert 2018</a></li>
+
+<li ><a  title="Disease Alert 2019" href="index1.php?lang=1&amp;level=1&amp;sublinkid=6284&amp;lid=4213" >Disease Alert 2019</a></li>
+
+<li ><a  title="Disease Alert 2020" href="index1.php?lang=1&amp;level=1&amp;sublinkid=7042&amp;lid=5013" >Disease Alert 2020</a></li>
+
+<li ><a  title="Disease Alert : 2021" href="index1.php?lang=1&amp;level=1&amp;sublinkid=7591&amp;lid=5617" >Disease Alert : 2021</a></li>
+
+<li ><a  title="Disease Alert : 2022" href="index1.php?lang=1&amp;level=1&amp;sublinkid=8085&amp;lid=6145" >Disease Alert : 2022</a></li>
+
+	            	            </ul>
+	            	          
+
+
+                        	          </li>
+
+
+
+              		<li class="menubar_7"><a title="Seasonal Influenza (H1N1) (Alt + Shift + g)" href="index4.php?lang=1&amp;level=0&amp;linkid=453&amp;lid=3906" accesskey="g">Seasonal Influenza (H1N1)</a>
+
+
+
+                        	          </li>
+
+
+
+              		<li class="menubar_8"><a title="IHIP (Alt + Shift + h)" href="index4.php?lang=1&amp;level=0&amp;linkid=454&amp;lid=3977" accesskey="h">IHIP</a>
+
+	            	<ul class="" >
+	            	
+<li><a  href="showfile.php?lid=4773" title="IDSP-IHIP android application user manual for health worker SS_V2.8&nbsp;PDF, 1478 KB" target="_blank">IDSP-IHIP android application user manual for health worker SS_V2.8</a></li>
+
+
+<li><a  href="showfile.php?lid=4778" title="IDSP-IHIP User manual for P Form users of Health Facilities (PHC, CHC etc)_v3_DJ&nbsp;PDF, 1584 KB" target="_blank">IDSP-IHIP User manual for P Form users of Health Facilities (PHC, CHC etc)_v3_DJ</a></li>
+
+
+<li><a  href="showfile.php?lid=4777" title="IDSP-IHIP User manual for L Form users of Laboratories_v3_DJ&nbsp;PDF, 1002 KB" target="_blank">IDSP-IHIP User manual for L Form users of Laboratories_v3_DJ</a></li>
+
+
+<li><a  href="showfile.php?lid=4774" title="IDSP-IHIP Event alert and outbreak investigation manual SS_V9.9&nbsp;PDF, 1915 KB" target="_blank">IDSP-IHIP Event alert and outbreak investigation manual SS_V9.9</a></li>
+
+
+<li><a  href="showfile.php?lid=4775" title="IDSP-IHIP User manual for administration menu SS_V9.9&nbsp;PDF, 1619 KB" target="_blank">IDSP-IHIP User manual for administration menu SS_V9.9</a></li>
+
+
+<li><a  href="showfile.php?lid=4776" title="IDSP-IHIP user manual for DSO SS_V9.9&nbsp;PDF, 1722 KB" target="_blank">IDSP-IHIP user manual for DSO SS_V9.9</a></li>
+
+
+<li><a  href="showfile.php?lid=4779" title="IDSP-IHIP User manual for State level users_v3_DJ&nbsp;PDF, 1094 KB" target="_blank">IDSP-IHIP User manual for State level users_v3_DJ</a></li>
+
+	            	            </ul>
+	            	          
+
+
+                        	          </li>
+
+
+
+              		<li class="menubar_9"><a title="SHOC (Alt + Shift + i)" href="index4.php?lang=1&amp;level=0&amp;linkid=418&amp;lid=3709" accesskey="i">SHOC</a>
+
+
+
+                        	          </li>
+
+
+
+              <li class="menubar_10"><a href="photogallery.php" title="Photo Gallery (Alt + Shift + j)" target="_blank" accesskey="j">Photo Gallery</a>
+
+
+
+                        	          </li>
+
+
+
+              		<li class="menubar_11"><a title="Contact Us (Alt + Shift + k)" href="index4.php?lang=1&amp;level=0&amp;linkid=320&amp;lid=615" accesskey="k">Contact Us</a>
+
+	            	<ul class="" >
+	            	<li ><a  title="CSU Contact Details" href="index1.php?lang=1&amp;level=1&amp;sublinkid=5773&amp;lid=3702" >CSU Contact Details</a></li>
+
+<li ><a  title="IDSP Team Details" href="index1.php?lang=1&amp;level=1&amp;sublinkid=5774&amp;lid=3704" >IDSP Team Details</a></li>
+
+<li ><a  title="List of State Surveillance Officers" href="index1.php?lang=1&amp;level=1&amp;sublinkid=6614&amp;lid=4552" >List of State Surveillance Officers</a></li>
+
+<li ><a  title="State RRT Contact Details" href="index1.php?lang=1&amp;level=1&amp;sublinkid=6356&amp;lid=4302" >State RRT Contact Details</a></li>
+
+<li ><a  title="Lab Mapping" href="index1.php?lang=1&amp;level=1&amp;sublinkid=6455&amp;lid=4387" >Lab Mapping</a></li>
+
+<li ><a  title="State IDSP Sites" href="index1.php?lang=1&amp;level=1&amp;sublinkid=6044&amp;lid=3680" >State IDSP Sites</a></li>
+
+	            	            </ul>
+	            	          
+
+
+                        	          </li>
+
+
+
+              
+
+<div style="clear:both"></div>
+</ul>
+<div class="breadcrumb"><a href="index.php">Home</a>&nbsp;&raquo;&nbsp;<a href='index4.php?lang=1&amp;level=0&amp;linkid=406&amp;lid=3689' title='Weekly Outbreaks'>Weekly Outbreaks</a></div>
+</div>	   
+</div><div>
+	
+	<!--<div class="right">
+		</div>-->
+    
+	<div class="leftbar">				<a class="extranalredirect" href="https://ncdc.mohfw.gov.in/"  target="_blank" ><img src="WriteReadData/p92g8/10795246611580895321.png" width="160" height="58" border="0" class="textbottom" alt="Novel Corona Virus Helpline number 011-23978046" title="Novel Corona Virus Helpline number 011-23978046"/></a>
+							<a class="extranalredirect" href="index4.php?lang=1&amp;level=0&amp;linkid=408&amp;lid=3691"  target="_blank" ><img src="WriteReadData/p92g8/26630610691465819508.png" width="160" height="58" border="0" class="textbottom" alt="Information Technology" title="Information Technology"/></a>
+							<a class="extranalredirect" href="index4.php?lang=1&amp;level=0&amp;linkid=409&amp;lid=3692"  target="_blank" ><img src="WriteReadData/p92g8/30921728311465819533.png" width="160" height="58" border="0" class="textbottom" alt="Laboratory" title="Laboratory"/></a>
+							<a class="extranalredirect" href="index4.php?lang=1&amp;level=0&amp;linkid=410&amp;lid=3693"  target="_blank" ><img src="WriteReadData/p92g8/28015975351465819593.png" width="160" height="58" border="0" class="textbottom" alt="Human Resource & Training" title="Human Resource & Training"/></a>
+							<a class="extranalredirect" href="index4.php?lang=1&amp;level=0&amp;linkid=411&amp;lid=3694"  target="_blank" ><img src="WriteReadData/p92g8/99472318981580895991.png" width="160" height="58" border="0" class="textbottom" alt="Media Scanning And Verification" title="Media Scanning And Verification"/></a>
+							<a class="extranalredirect" href="index4.php?lang=1&amp;level=0&amp;linkid=403&amp;lid=3685"  target="_blank" ><img src="WriteReadData/p92g8/48709389391465819661.png" width="160" height="58" border="0" class="textbottom" alt="Outbreaks" title="Outbreaks"/></a>
+							<a class="extranalredirect" href="index4.php?lang=1&amp;level=0&amp;linkid=412&amp;lid=3695"  target="_blank" ><img src="WriteReadData/p92g8/54792157821580895658.png" width="160" height="58" border="0" class="textbottom" alt="Data Management" title="Data Management"/></a>
+							<a class="extranalredirect" href="index4.php?lang=1&amp;level=0&amp;linkid=413&amp;lid=3696"  target="_blank" ><img src="WriteReadData/p92g8/5688458341465819712.png" width="160" height="58" border="0" class="textbottom" alt="Budget & Finance" title="Budget & Finance"/></a>
+							<a class="extranalredirect" href="index4.php?lang=1&amp;level=0&amp;linkid=414&amp;lid=1610"  target="_blank" ><img src="WriteReadData/p92g8/32192367901465819728.png" width="160" height="58" border="0" class="textbottom" alt="Resources" title="Resources"/></a>
+			</div>
+	
+	<div class="contentmain1"><div id="maincont">
+    <div class="middlecontent">
+                <div class="pagetitle"><h1>Weekly Outbreaks</h1><span class="cmsback"><a title="Back" href="no previous page">Back</a></span></div>
+                            <div id="cmscontent"><p>&nbsp;</p>
+<table style="height: 1107px; float: left;" border="2" width="716" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td width="171" height="80">
+<div class="style9" align="center"><span style="font-size: 10pt;"><strong>YEAR</strong></span></div>
+</td>
+<td width="592" height="80"><span style="font-size: 10pt;"><strong>&nbsp;WEEKS</strong></span></td>
+</tr>
+<tr>
+<td width="171" height="80">
+<div class="style9" align="center"><span style="font-size: 10pt;"><strong>2026</strong></span></div>
+</td>
+<td width="592" height="80">
+<p><span style="font-size: 10pt;">&nbsp;<a title="1st week of 2026" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/32425736611771394393.pdf" target="_blank">1st</a>&nbsp;<a title="2nd Week of 2026" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/84687716011771571627.pdf" target="_blank">2nd</a>&nbsp;<a title="3rd Week of 2026" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/24052485791772688905.pdf" target="_blank">3rd</a>&nbsp;<a title="4th week of 2025" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/62327898311773118282.pdf" target="_blank">4th</a>&nbsp;<a title="5th week of 2026" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/61330132381773118318.pdf" target="_blank">5th</a>&nbsp;<a title="6th week of 2026" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/8630356681773634091.pdf" target="_blank">6th</a>&nbsp;<a title="7th week of 2026" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/97147592791774331421.pdf" target="_blank">7th</a>&nbsp;<a title="8th week of 2026" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/18344585431774331453.pdf" target="_blank">8th</a></span></p>
+</td>
+</tr>
+<tr>
+<td width="171" height="80">
+<div class="style9" align="center"><span style="font-size: 10pt;"><strong>2025</strong></span></div>
+</td>
+<td width="592" height="80">
+<p><span style="font-size: 10pt;"><a href="https://drive.google.com/file/d/1S-Nw1WSp_GngcPFZt354ebS8VPBD-DI9/view?usp=sharing">1st</a> <a href="https://drive.google.com/file/d/1NTa_RiSHFz2tgglo1MO2Uzlxz3-sMZRY/view?usp=sharing">2nd</a> <a href="https://drive.google.com/file/d/1sm_Cbbu10StWvDdyxYQ9pCCapLApoBf2/view?usp=sharing">3rd</a> <a href="https://drive.google.com/file/d/1PS4CQgeY7LhJzzsdmAsAZmtFVV5nlSqn/view?usp=sharing">4th</a> <a href="https://drive.google.com/file/d/19MJ_El2lAqjKWs1pw4mDOo7-toNAWOP9/view?usp=sharing">5th</a> <a href="https://drive.google.com/file/d/1rB7lRuFPJehunDAEi4fCK0g6gFBAbj11/view?usp=sharing">6th</a> <a href="https://drive.google.com/file/d/1WuXv-B_RFfcga4aW517mzPQvaVt8usZ9/view?usp=sharing">7th</a> <a href="https://drive.google.com/file/d/1Dn7BmPtXMj23YbosQJDEmh_9V_unjAfb/view?usp=sharing">8th</a> <a href="https://drive.google.com/file/d/1Ouw_woI_VEoLfqpB3ohZZienm6bzDTP4/view?usp=sharing">9th</a> <a href="https://drive.google.com/file/d/1SlbSsNJcNn8e98GAkw_ZV8RCie5LAMvk/view?usp=drive_link">10th</a>&nbsp;<a href="https://drive.google.com/file/d/14pv1Xhz_gN3Z2i-DoeXyMEoyTh-djy9D/view?usp=drive_link">11th</a>&nbsp; <a href="https://drive.google.com/file/d/1EfzGMXjKtgCTqPaEwE5SG9gjoFbxVN0k/view?usp=sharing">12th</a>&nbsp;<a href="https://drive.google.com/file/d/17KUukYNBjx8JXYRyFWFe9ENe2JFCnPTi/view?usp=sharing">13th</a>&nbsp;<a title="14th Week 2025" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/19859808031748855005.pdf" target="_blank">14th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/73169914541749106418.pdf">15th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/16111524191749201952.pdf">16th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/83738128151750661230.pdf">17th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/49519545601751257248.pdf">18th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/75788759701752062509.pdf">19th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/46878165591752552468.pdf">20th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/63892529841752814846.pdf">21st</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/63053630001754370208.pdf">22nd</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/97741154541754032704.pdf">23rd</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/40497724221754048530.pdf">24th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/32429740761754893177.pdf">25th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/34745966901755506823.pdf">26th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/5346251801755842541.pdf">27th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/102422351756882459.pdf">28th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/59365499701757416180.pdf">29th</a><strong><br /></strong></span></p>
+<p><a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/2471833701757912313.pdf">30th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/37618885271758008500.pdf">31st</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/24391234031758598649.pdf">32nd</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/59012980081759128805.pdf">33rd</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/73327934151759730706.pdf">34th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/46133455371760349558.pdf">35th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/55664559961761716220.pdf">36th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/4345056491761883941.pdf">37th</a>&nbsp; <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/805895871763230500.pdf">38th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/81262998051763230366.pdf">39th</a>&nbsp;<a title="40th Week of 2025" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/31351332071764654053.pdf" target="_blank">40th</a>&nbsp;<a title="41st Week of 2025" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/4474994691764654405.pdf" target="_blank">41st</a>&nbsp;<a title="42nd Week of 2025" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/72841139511764924759.pdf" target="_blank">42nd</a>&nbsp;<a title="43rd Week of 2025" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/41131162841765953603.pdf" target="_blank">43rd</a>&nbsp;<a title="44 Week of 2025" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/9182768631766058094.pdf" target="_blank">44th</a>&nbsp;<a title="45th Week of 2025" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/1382217141766997965.pdf" target="_blank">45th</a>&nbsp;<a title="46th" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/85622695501767589998.pdf">46th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/98575532841768293928.pdf">47th</a>&nbsp;<a title="48th week" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/89531768051768972281.pdf" target="_blank">48th</a>&nbsp;<a title="49th week" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/86962910081768972316.pdf" target="_blank">49th</a>&nbsp;<a title="50th week of 2025" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/58225284751768980062.pdf" target="_blank">50th</a>&nbsp;<a title="51st Week of 2025" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/65130675251770705678.pdf" target="_blank">51st</a>&nbsp;<a title="52nd Week of 2025" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/24596635601770894009.pdf" target="_blank">52nd</a></p>
+</td>
+</tr>
+<tr>
+<td style="text-align: center;" width="171" height="80"><span style="font-size: 10pt;"><strong>2024</strong></span></td>
+<td width="592" height="80">
+<p><span style="font-size: 10pt;"><a href="https://drive.google.com/file/d/1SsmjJf-wrTtau9DM5YK3qthByCrmK7JE/view?usp=sharing">1st</a> <a href="https://drive.google.com/file/d/1LJdSIdb0D3WTdVSw_HkwVKJKaFU1gIA-/view?usp=sharing">2nd</a> <a href="https://drive.google.com/file/d/1BUQRAAr6jqLY1U6po6FwpfCEAErCCoEu/view?usp=sharing">3rd</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/81470887121748948191.pdf">4th</a> <a href="https://drive.google.com/file/d/1ugVynaeUhTSP9wSPJEpnyFvm-yDwJYWD/view?usp=drive_link">5th</a> <a href="https://drive.google.com/file/d/171CIVyUf_g8WWV5iy-BBsxOJ-w3TjxeK/view?usp=sharing">6th</a> <a href="https://drive.google.com/file/d/1p084F_Nkx3PvKFTnIUxUwfeT62epyzkX/view?usp=sharing">7th</a>&nbsp;<a href="https://drive.google.com/file/d/1RPKEGDrNDELaz3LKfCCY9NC8kC8PufB4/view?usp=sharing">8th</a> <a href="https://drive.google.com/file/d/1oOCt8avv_yfOlsQ047XjCwtEOM5dq5CC/view?usp=sharing">9th</a> <a href="https://drive.google.com/file/d/1lumtRYDosARGeEKcHfggt5epdtyitS1A/view?usp=sharing">10th</a> <a href="https://drive.google.com/file/d/1qYHV0dODb1_v3VgI49O-x5MAjMYYThBs/view?usp=sharing">11th</a>&nbsp;<a href="https://drive.google.com/file/d/1gYke6h08qbm30tgTqi88YvneBSmh3cZW/view?usp=sharing">12th</a>&nbsp;<a href="https://drive.google.com/file/d/1FdbshEogmU7Ut4wY8iNKEVDE6J-4gGm_/view?usp=sharing">13th</a> <a href="https://drive.google.com/file/d/1VYR3JHc7T7bMnk8r7j83OfQHeJ4p_qJt/view?usp=sharing">14th</a> <a href="https://drive.google.com/file/d/1p93pnw30hl6Dsg1Tz3UooGaX9ifs7bPS/view?usp=sharing">15th</a> <a href="https://drive.google.com/file/d/1Z4wqatbeSAiQogSZpSyfh0TPhtsIGbpO/view?usp=sharing">16th</a> <a href="https://drive.google.com/file/d/181r-U1xoqvGFyer9pcRBisV_n23W5G90/view?usp=sharing">17th</a> <a href="https://drive.google.com/file/d/1bnbn-nVYBADrMvxH67GkNaPq87YwzTYB/view?usp=sharing">18th</a> <a href="https://drive.google.com/file/d/1X0AHVK_AExD2cRKNk-7K5umZB_YdDMSR/view?usp=sharing">19th</a> <a href="https://drive.google.com/file/d/1BFi8uM9DDwb0Q-X-1vJ4pCiUJqMWryAe/view?usp=sharing">20th</a> <a href="https://drive.google.com/file/d/1JtZCMGp5-wNBbBYv02xdCujs8r-ba6uh/view?usp=sharing">21st</a>&nbsp;<a href="https://drive.google.com/file/d/1J3BzC_ocEoWG2nbQiuRSvfbD7h1Vw0Bw/view?usp=sharing">22nd</a>&nbsp;<a href="https://drive.google.com/file/d/1oW5w73kaCCnaeJmQU6lJOwy-afvX_5O3/view?usp=sharing">23rd</a> <a href="https://drive.google.com/file/d/1JquWgitb12IqEsQh34sX1IQ5g9L2IiW6/view?usp=sharing">24th</a> <a href="https://drive.google.com/file/d/1zNmXoGphKZJBRg5fv2ak9rOFS7isXJqv/view?usp=sharing">25th</a> <a href="https://drive.google.com/file/d/1nqmrT1K0yMGVLubn_1c3OR5Tjh7OmIW1/view?usp=sharing">26th</a> <a href="https://drive.google.com/file/d/1RuBZeJLDaedV8Vj7Y4RPdvv05rGbqiPD/view?usp=sharing">27th</a> <a href="https://drive.google.com/file/d/1n4uySrCezHyJbLipKwwh1KfEewON_gDh/view?usp=sharing">28th</a> <a href="https://drive.google.com/file/d/1PtXxrZ4jXTUqN93sMi1mds74n-oxCrOm/view?usp=sharing">29th</a>&nbsp;<a href="https://drive.google.com/file/d/1iJ0y1mspBD68tD58TOCT75c-7YBzlo5L/view?usp=sharing">30th</a> <a href="https://drive.google.com/file/d/1lKaVabDcJwf64Cj3C_v-IbLkA878JHxI/view?usp=sharing">31st</a> <a href="https://drive.google.com/file/d/1R48Z4mop81jCe8hRRq-yONUDo0y3ZRtt/view?usp=sharing">32nd</a> <a href="https://drive.google.com/file/d/1gZ3m-gJslKuzmCdhnit_Ha1au9-P8DTt/view?usp=sharing">33rd</a>&nbsp;<a href="https://drive.google.com/file/d/1sc7KamA4UXuB9YImoHPyO9yVAzEnChZ9/view?usp=sharing">34th</a> <a href="https://drive.google.com/file/d/1H1pLNH7m8t-Fi_bqPC1O7rjYY1BPgPSz/view?usp=sharing">35th</a> <a href="https://drive.google.com/file/d/18fDoWSo9C7hGzSpYWdxI65CfNejBXhfH/view?usp=sharing">36th</a>&nbsp;<a href="https://drive.google.com/file/d/1gZY4wd-G9b8Xk_3L18ZO1H17FsDGnTR7/view?usp=sharing">37th</a> <a href="https://drive.google.com/file/d/1E8QA8_G2Z6GnlDWwvE2VCa9JAf2kykDK/view?usp=sharing">38th</a> <a href="https://drive.google.com/file/d/1U9yLalb31zQCj8Sx6XVNqvSSl-j4rm_J/view?usp=sharing">39th</a> <a href="https://drive.google.com/file/d/1i-fun3UzME2SCF9TbM6EKJ3A12EBW0_L/view?usp=sharing">40th</a> <a href="https://drive.google.com/file/d/1Cpr_45rvsaUqWiA3pmumANhkOcHo5o1i/view?usp=sharing">41st</a> <a href="https://drive.google.com/file/d/1fdXlPXw4utZVWk5bevJ3B0lFKH7dmKNr/view?usp=sharing">42nd</a>&nbsp;<a href="https://drive.google.com/file/d/1ckrHLT9YO4ioQ7B0PQX1jlsSGkm_AsQT/view?usp=drive_link">43rd</a> <a href="https://drive.google.com/file/d/1IODkFK_BavqO6G38T5jFvlzkOpUjn3En/view?usp=drive_link">44th</a> <a href="https://drive.google.com/file/d/1wsWUF7CyysoU1kObUGMj8AEkd_NdDfWb/view?usp=sharing">45th</a> <a href="https://drive.google.com/file/d/1aEF2AI-e-XLx29QWfA4JBAWsSmnu9QcZ/view?usp=sharing">46th</a>&nbsp;<a href="https://drive.google.com/file/d/1gpGTcGuBf4ZyDJK6FXMsu9yxzw0WsiYi/view?usp=sharing">47th</a> <a href="https://drive.google.com/file/d/1Wj4RIO8qr0ofT__7MdINowHUKXDe9x6l/view?usp=sharing">48th</a> <a href="https://drive.google.com/file/d/1Ll2rwBUaPWq9q9BKPCRQGYnQ9Jwgk2dp/view?usp=sharing">49th</a> <a href="https://drive.google.com/file/d/1WL87VTQwhGyTmpCGGi3XanbcO4Ltj5cb/view?usp=sharing">50th</a> <a href="https://drive.google.com/file/d/1nLk5mRjguqOvbz__-6rFWBg7H0HvmRau/view?usp=sharing">51st</a> <a href="https://drive.google.com/file/d/1KSBt394Clc-njJck9l-MsxsO8wiZEP0_/view?usp=sharing">52nd</a></span></p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td style="text-align: center;" width="171" height="80"><span style="font-size: 10pt;"><strong>2023</strong></span></td>
+<td width="592" height="80">
+<p title="1st Week of 2022"><span style="font-size: 10pt;"><a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/56953886141677569586.pdf">1st</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/5598982481677737839.pdf">2nd</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/59609550111678770735.pdf">3rd</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/22483332931678770810.pdf">4th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/4298719451679310429.pdf">5th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/43588480701679571484.pdf">6th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/92837229251680676582.pdf">7th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/959182831681282940.pdf">8th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/5334491831681890297.pdf">9th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/24421597211682506215.pdf">10th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/90932843861683201733.pdf">11th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/87996730991684214595.pdf">12th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/19237813091684214647.pdf">13th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/58269660581685423781.pdf">14th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/3439901971685510753.pdf">15th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/4625928981686305861.pdf">16th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/48854385361688450498.pdf">17th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/8984621471688550207.pdf">18th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/55850372501688721705.pdf">19th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/59542223571689673947.pdf">20th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/64657729271690964415.pdf">21st</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/9050581631691147080.pdf">22nd</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/15879821711692006852.pdf">23rd</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/23869537881693295660.pdf">24th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/3934934481693388430.pdf">25th</a> <a href="https://drive.google.com/file/d/10tr8uV-XSxl0YymY9kEYFlVN5Q5FuUnV/view?usp=sharing">26th</a> <a href="https://drive.google.com/file/d/11IOaiQ4kyPfmHKyKbD__BvJw0rXYgxqT/view?usp=sharing">27th</a>&nbsp;<a href="https://drive.google.com/file/d/13aRKLFiItK2cf_UvPEJPNjqi1BfVhOgQ/view?usp=sharing">28th</a> <a href="https://drive.google.com/file/d/1TJegZJHdb9mY3Lmep4ZmBWvDm-gEKlZn/view?usp=sharing">29th</a> <a href="https://drive.google.com/file/d/1CeI73epXkepY7G4zhRgDLey97RCg9EWM/view?usp=sharing">30th</a> <a href="https://drive.google.com/file/d/1WbqirOXgbmGUZ4RJm2lstPviLlfRJDDI/view?usp=sharing">31st</a> <a href="https://drive.google.com/file/d/16IxSuOvE-dNVNzSQi-RVFRO21tAFxBNU/view?usp=sharing">32nd</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/33666127771697525084.pdf">33rd</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/1036560991697701673.pdf">34th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/6334518031698667764.pdf">35th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/128660161699611747.pdf">36th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/47975176701700192645.pdf">37th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/57241746311700469239.pdf">38th</a> <a href="https://drive.google.com/file/d/1zYcQ-s1bn2oIZC7s75StEv3gfH7-SG9m/view?usp=sharing">39th</a>&nbsp;<a href="https://drive.google.com/file/d/1_Eld-OoL2R7Jep_egDvTejeVoA1UqZHH/view?usp=sharing">40th</a>&nbsp;<a href="https://drive.google.com/file/d/1bfBuLDqCgReHfZmfn0vGSishe-joRspF/view?usp=sharing">41st</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/17113853891702917780.pdf">42nd</a> <a href="https://drive.google.com/file/d/1S2NwWg4kkwG5JzyucpfaekuTb7M7Y338/view?usp=sharing">43rd</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/11684956991704779982.pdf">44th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/58496833651705032329.pdf">45th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/17889938321705308095.pdf">46th</a> <a href="https://drive.google.com/file/d/1ACnjp1gpgdeAlhbzjvolAjb8O8_Rtizb/view?usp=sharing">47th</a> <a href="https://drive.google.com/file/d/12j_m_utGsNBRwiEckjuwzSCdpcFvrLlO/view?usp=sharing">48th</a> <a href="https://drive.google.com/file/d/1lABEzjOsFk3hNk-BBFyc7vVRO773XpHN/view?usp=sharing">49th</a>&nbsp;<a href="https://drive.google.com/file/d/1EOIJyqtZLVjDIz1q7-sjZBn6hMFM1bZ9/view?usp=sharing">50th</a> <a href="https://drive.google.com/file/d/1N1nx9L9PvucIeHPh0s_Y93brf_LFM322/view?usp=sharing">51st</a> <a href="https://drive.google.com/file/d/1ruCBZP_Cgn85cFd7KPeihNaLg8264gNz/view?usp=sharing">52nd</a></span></p>
+</td>
+</tr>
+<tr>
+<td style="text-align: center;" width="171" height="80">
+<div class="style9" align="center"><span style="font-size: 10pt;"><strong>2022</strong></span></div>
+</td>
+<td width="592" height="80">
+<p><span style="font-size: 10pt;"><a title="1st Week of 2022" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/2548782891644495164.pdf" target="_blank">1st</a>&nbsp;<a title="2nd Week of 2022" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/7295787021644495213.pdf" target="_blank">2nd</a>&nbsp;<a title="3rd Week of 2022" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/5146664691645083574.pdf" target="_blank">3rd</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/89343299521646644982.pdf">4th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/70457157021646826766.pdf">5th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/50723308761648360611.pdf">6th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/80255800071648722166.pdf">7th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/62747270011649328179.pdf">8th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/35671841001650605515.pdf">9th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/1392278531651211316.pdf">10th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/17777132131651643473.pdf">11th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/47642712261652251458.pdf">12th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/27714369291652936295.pdf">13th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/25631695521654237028.pdf">14th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/3440912171654257519.pdf">15th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/8769878311655962403.pdf">16th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/7494517571658218152.pdf">17th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/1679188201658218211.pdf">18th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/25831535421658994103.pdf">19th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/17460277921659429678.pdf">20th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/48206806551659700618.pdf">21st</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/69983681661495600.pdf">22nd</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/1409615621661929367.pdf">23rd</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/33555288411662452396.pdf">24th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/10534460671663568873.pdf">25th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/97322230781664263759.pdf">26th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/74187654281664790779.pdf">27th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/83459743991665057580.pdf">28th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/80752570771665481474.pdf">29th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/79431194251666685561.pdf">30th</a>&nbsp;<a title="31st Week of 2022" href="https://www.idsp.mohfw.gov.in/WriteReadData/l892s/50518998681666778173.pdf" target="_blank">31st</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/4064579051667198471.pdf">32nd</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/45756211601667459801.pdf">33rd</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/73482782211667971918.pdf">34th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/94446467611669198494.pdf">35th</a> <br /></span></p>
+<p><span style="font-size: 10pt;"><a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/67492866371669284742.pdf">36th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/75891972881670501228.pdf">37th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/78391596911671087086.pdf">38th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/11984820951671616638.pdf">39th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/42160159931671776389.pdf">40th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/51700607561672038266.pdf">41st</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/1430537991672296570.pdf">42nd</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/25411693011672911468.pdf">43rd</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/8511094351673004835.pdf">44th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/31213653551673410239.pdf">45th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/60008466191674111579.pdf">46th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/39954396811675250534.pdf">47th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/66557506361675679880.pdf">48th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/16602315821676010289.pdf">49th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/2882454301676010303.pdf">50th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/37421173271676361045.pdf">51th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/54855544991676459270.pdf">52nd</a></span></p>
+</td>
+</tr>
+<tr>
+<td style="text-align: center;" width="171" height="80">
+<div class="style9" align="center"><span style="font-size: 10pt;"><strong>&nbsp;</strong></span></div>
+<span style="font-size: 10pt;"><strong>2021</strong></span></td>
+<td width="592" height="80">
+<p><span style="font-size: 10pt;"><a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/54588936701614162099.pdf">1st</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/65498445311614162134.pdf">2nd</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/74204773541614676896.pdf">3rd</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/4803207561615807414.pdf">4th</a>&nbsp;<a title="5th Week of 2021" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/4197231291617278271.pdf">5th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/63739555761617691316.pdf">6th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/40381941051618291545.pdf">7th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/92677823771621846952.pdf">8th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/70486229221621846974.pdf">9th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/30875961491622115622.pdf">10th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/75398645741622451261.pdf">11th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/59880574731623130107.pdf">12th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/97509421901623653932.pdf">13th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/94994875221624427606.pdf">14th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/50142595531625035099.pdf">15th</a>&nbsp;<a title="16th Week of 2021" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/50964838001625218861.pdf" target="_blank">16th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/52349419351625728884.pdf">17th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/73666412961626684927.pdf">18th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/89997464371627471359.pdf">19th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/77905767661628494849.pdf">20th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/54136961551628675774.pdf">21st</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/10751456901629710010.pdf">22nd</a>&nbsp;<a title="23rd Week of 2021" href="https://www.idsp.mohfw.gov.in/WriteReadData/l892s/71666443691631189657.pdf" target="_blank">23rd</a>&nbsp;<a title="24th Week of 2021" href="https://www.idsp.mohfw.gov.in/WriteReadData/l892s/3818378521631189682.pdf" target="_blank">24th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/25286157331631579632.pdf">25th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/12830469691632485260.pdf">26th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/93858438291632994388.pdf">27th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/47953744461634031895.pdf">28th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/42514392891634203744.pdf">29th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/53945400761634203762.pdf">30th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/74168424891635145233.pdf" target="_blank">31st</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/60690508801635853024.pdf">32nd</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/71204470671637580725.pdf">33rd</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/79268315211637580936.pdf">34th</a>&nbsp;<a title="35th Week of 2021" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/67323893291638446578.pdf" target="_blank">35th</a>&nbsp;<a title="36th Week of 2021" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/7803926841638446619.pdf" target="_blank">36th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/68142848861638769472.pdf">37th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/12628276741640844117.pdf">38th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/78048457291640928892.pdf">39th</a>&nbsp;<a title="40th Week of 2021" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/90987822861641383977.pdf" target="_blank">40th</a>&nbsp;<a title="41st Week of 2021" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/11273184721641384072.pdf" target="_blank">41st</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/49912946621641555899.pdf">42nd</a>&nbsp;<a title="43rd Week of 2021" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/12385261621641816039.pdf" target="_blank">43rd</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/4597934061641988247.pdf">44th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/37476946981642145276.pdf">45th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/37155971601642407309.pdf">46th</a>&nbsp;<a title="46th Week of 2021" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/99070210871642594974.pdf" target="_blank">47th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/907026181642679041.pdf">48th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/63934703921642751757.pdf">49th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/67474475281643264551.pdf">50th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/42140533011643607466.pdf">51st</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/3693633111643607555.pdf">52nd</a></span></p>
+</td>
+</tr>
+<tr>
+<td style="text-align: center;" width="171" height="80">
+<div class="style9" align="center"><span style="font-size: 10pt;"><strong>2020</strong></span></div>
+</td>
+<td width="592" height="80"><span style="font-size: 10pt;"><a title="Week 1 of 2020" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/48719514701583384078.pdf">1st</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/27385427641583741592.pdf">2nd</a>&nbsp;<a title="3rd week of 2020" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/39159205151584345522.pdf">3rd</a> <a title="4th week uploaded" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/76464278111586340109.pdf">4th</a> <a title="5th Week of 2020" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/91997163121586426717.pdf">5th</a> <a title="6th week of 2020" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/8960781311589282489.pdf">6th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/55963304211589526100.pdf">7th&nbsp;</a> <a title="8th week of 2020" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/55485940871590493139.pdf">8th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/58051976421592202723.pdf">9th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/34059301592392433.pdf">10th</a>&nbsp;<a title="11th Week 2020" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/63008264611592915163.pdf" target="_blank">11th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/72984700061593157501.pdf">12th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/47749922001595312153.pdf">13th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/75910552131595312482.pdf">14th</a>&nbsp;<a title="15th Week of 2020" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/82748353081596538437.pdf" target="_blank">15th</a>&nbsp;<a title="16th Week of 2020" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/34230801596538550.pdf" target="_blank">16th</a> <a title="17th " href="https://idsp.mohfw.gov.in/WriteReadData/l892s/49994483731596602292.pdf">17th&nbsp;</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/5964152161596712701.pdf">18th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/26128241981597124552.pdf">19th&nbsp;</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/57704139231597648582.pdf">20th&nbsp;</a> <a href="https://drive.google.com/file/d/1IpcZap2hw84ELWDYYkCYpKj-7F1gHHiD/view?usp=sharing">21st&nbsp;</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/12542165061598342727.pdf">22nd</a>&nbsp; <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/26841813001598859859.pdf">23rd</a>&nbsp; <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/40169163971598859879.pdf">24th&nbsp;</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/72315328771599117641.pdf">25th&nbsp;</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/82652121441599205047.pdf">26th&nbsp;</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/76245669481599205071.pdf">27th&nbsp;</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/7996614701600316906.pdf">28th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/75493226621600316927.pdf">29th&nbsp;</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/6229883631601365884.pdf">30th</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/81792301181601365912.pdf">31st</a>&nbsp;<a title="32nd Week of 2020" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/76345468981602073147.pdf" target="_blank">32nd&nbsp;</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/3900624281602495904.pdf">33rd&nbsp;</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/79615858811603084941.pdf">34th&nbsp;</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/20155875121604654822.pdf">35th</a>&nbsp; <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/94317400911604655031.pdf">36th&nbsp;</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/42935830501604991853.pdf">37th&nbsp;</a>&nbsp;&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/35676360391606195472.pdf">38th&nbsp;</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/64995502961606195427.pdf">39th&nbsp;</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/35786420331606195227.pdf">40th</a>&nbsp;&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/99595557981606195263.pdf">41st</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/6061046811606368261.pdf">42nd</a>&nbsp;<a title="43rd Week of 2020" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/57351711651607418821.pdf" target="_blank">43rd&nbsp;&nbsp;</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/90708520581607945512.pdf">44th</a>&nbsp; <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/57192284951607940109.pdf">45th</a>&nbsp;<a href="http://164.100.54.41/WriteReadData/l892s/52195839271608540270.pdf">46th</a>&nbsp;<a title="47th Week of 2020" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/88490139401610000902.pdf" target="_blank">47th</a>&nbsp;<a title="48th Week of 2020" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/14887303501610440276.pdf" target="_blank">48th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/8181197221610615473.pdf">49th&nbsp;</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/90829141301611039090.pdf">50th</a>&nbsp;&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/7600145861611826717.pdf">51st</a>&nbsp;<a title="52nd Week of 2020" href="https://www.idsp.mohfw.gov.in/WriteReadData/l892s/21592462931612246615.pdf" target="_blank">52nd</a>&nbsp;&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/6601227421612941709.pdf">53rd</a></span></td>
+</tr>
+<tr>
+<td style="text-align: center;" width="171" height="80">
+<div class="style9" align="center"><strong><span style="font-size: 10pt;">2019&nbsp;</span></strong></div>
+</td>
+<td width="592" height="80"><span style="font-size: 10pt;"><a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/012019.pdf" target="_blank">1st</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/022019.pdf" target="_blank">2nd</a> <a title="3rd Week of 2019" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/032019.pdf" target="_blank">3rd</a>&nbsp;<a title="4th Week of 2019" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/042019.pdf" target="_blank">4th</a>&nbsp;<a title="5th Week" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/052019.pdf" target="_blank">5th</a>&nbsp;<a title="6th Week" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/062019.pdf" target="_blank">6th</a> <a title="7th" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/70114365031553578502.pdf" target="_blank">7th</a> <a title="8th" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/3490631051553578944.pdf" target="_blank">8th</a>&nbsp;<a title="9th Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/6589945201554276858.pdf" target="_blank">9th</a>&nbsp;<a title="10th Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/99151176221556005805.pdf" target="_blank">10th</a>&nbsp;<a title="11th" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/58135622001555071060.pdf" target="_blank">11th</a>&nbsp;<a title="12th Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/11468971641556005847.pdf" target="_blank">12th</a>&nbsp;<a title="13th Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/17603578201556280184.pdf" target="_blank">13th</a> <a title="14th" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/67310881641556708881.pdf" target="_blank">14th</a>&nbsp;<a title="15th Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/6590096481557832331.pdf" target="_blank">15th</a>&nbsp;<a title="16th" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/21323410851557989924.pdf" target="_blank">16th</a> <a title="17th Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/88599375341559045751.pdf" target="_blank">17th</a>&nbsp;<a title="18th Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/7712669551559045817.pdf" target="_blank">18th</a>&nbsp;<a title="19th Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/80647405011559539826.pdf" target="_blank">19th</a>&nbsp;<a title="20th Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/55569857191561115369.pdf" target="_blank">20th</a>&nbsp;<a title="21st Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/42153183271561703061.pdf" target="_blank">21st</a>&nbsp;<a title="22nd Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/82640712431561703101.pdf" target="_blank">22nd</a>&nbsp;<a title="23rd week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/85360816881563359501.pdf" target="_blank">23rd</a>&nbsp;<a title="24th week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/7691730161563359625.pdf" target="_blank">24th</a>&nbsp;<a title="25th week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/25756315101563359659.pdf" target="_blank">25th</a>&nbsp;<a title="26th Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/68942651301564989114.pdf" target="_blank">26th</a> <a title="27th Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/35559832711564989155.pdf" target="_blank">27th</a> <a title="28th week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/45766197691565696325.pdf" target="_blank">28th</a> <a title="29th week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/45717479631566903502.pdf" target="_blank">29th </a><a title="30th week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/61242793991568706218.pdf">30th</a>&nbsp;<a title="31st week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/28346714001569322122.pdf">31st</a> <a title="32nd of week" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/3386018991569841125.pdf">32nd</a>&nbsp;<a title="33rd week 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/74743699461571052888.pdf">33rd</a>&nbsp;<a title="34th week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/29559503671572417006.pdf">34th</a>&nbsp;<a title="35th week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/77063109021572417436.pdf">35th</a> <a title="36th " href="https://idsp.mohfw.gov.in/WriteReadData/l892s/82656745161572606554.pdf">36th </a>&nbsp;<a title="37th Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/70521842991573621699.pdf" target="_blank">37th</a> <a title="38th" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/84412656471574839783.pdf">38th</a> <a title="39th" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/75110479251574835379.pdf">39th</a>&nbsp;<a title="40th Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/17724297961576151118.pdf" target="_blank">40th</a>&nbsp;<a title="41st" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/81692474481576480348.pdf">41st</a> <a title="42nd week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/95714695921576827903.pdf">42nd</a>&nbsp;<a title="43rd Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/5840814251577708329.pdf" target="_blank">43rd</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/4836479471577875954.pdf">44th</a> <a title="45th week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/57227886241578632023.pdf">45th</a>&nbsp;<a title="46th Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/90035950711578899621.pdf">46th</a> <a title="47th week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/2211220741579085810.pdf">47th</a> <a title="48th Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/73655817411579588506.pdf">48th</a>&nbsp;<a title="49th Week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/87432761971580215568.pdf" target="_blank">49th</a>&nbsp;<a title="50th week of 2019" href="https://idsp.mohfw.gov.in/WriteReadData/l892s/51324836071580451844.pdf">50th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/16441864901581914600.pdf">51st</a> <a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/59318143211581914621.pdf">52nd</a></span></td>
+</tr>
+<tr>
+<td style="text-align: center;" width="171" height="80">
+<div class="style9" align="center"><strong><span style="font-size: 10pt;">2018</span></strong></div>
+</td>
+<td width="592" height="80">
+<p><span style="font-size: 10pt;"><a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/012018.pdf">1st</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/022018.pdf" target="_blank">2nd</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/032018.pdf" target="_blank">3rd</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/042018.pdf" target="_blank">4th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/052018.pdf" target="_blank">5th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/062018.pdf" target="_blank">6th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/072018.pdf" target="_blank">7th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/082018.pdf" target="_blank">8th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/092018.pdf" target="_blank">9th</a> <a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/102018.pdf" target="_blank">10th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/112018.pdf" target="_blank">11th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/122018.pdf" target="_blank">12th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/132018.pdf" target="_blank">13th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/142018.pdf" target="_blank">14th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/25655158311465983344.pdf" target="_blank">15th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/162018.pdf" target="_blank">16th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/172018.pdf" target="_blank">17th</a> <a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/182018.pdf" target="_blank">18th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/192018.pdf" target="_blank">19th </a></span></p>
+<p><span style="font-size: 10pt;"><a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/202018.pdf" target="_blank">20th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/212018.pdf" target="_blank">21st</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/222018.pdf">22nd</a>&nbsp;<a title="23" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/93428147651531734413.pdf" target="_blank">23rd</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/242018.pdf">24th</a> </span><span style="font-size: 10pt;"><a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/252018.pdf" target="_blank">25th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/262018.pdf" target="_blank">26th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/272018.pdf" target="_blank">27th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/282018.pdf" target="_blank">28th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/292018.pdf" target="_blank">29th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/302018.pdf" target="_blank">30th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/312018.pdf" target="_blank">31st</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/322018.pdf" target="_blank">32nd</a> <a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/332018.pdf" target="_blank">33rd</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/342018.pdf" target="_blank">34th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/352018.pdf" target="_blank">35th</a> </span></p>
+<p><span style="font-size: 10pt;"><a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/362018.pdf" target="_blank">36th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/372018.pdf" target="_blank">37th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/382018.pdf" target="_blank">38th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/392018.pdf" target="_blank">39th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/402018.pdf" target="_blank">40th</a> <a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/412018.pdf" target="_blank">41st</a> <a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/422018.pdf" target="_blank">42nd</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/432018.pdf" target="_blank">43rd</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/442018.pdf" target="_blank">44th</a> <a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/452018.pdf" target="_blank">45th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/462018.pdf" target="_blank">46th</a> <a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/472018.pdf" target="_blank">47th</a> <a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/482018.pdf" target="_blank">48th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/492018.pdf" target="_blank">49th</a> <a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/502018.pdf" target="_blank">50th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/512018.pdf" target="_blank">51th</a> <a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/522018.pdf" target="_blank">52nd</a></span></p>
+<br />
+<p><span style="font-size: 10pt;">&nbsp;</span></p>
+</td>
+</tr>
+<tr>
+<td style="text-align: center;" width="171" height="80">
+<div class="style9" align="center"><span style="font-size: 10pt;"><strong>&nbsp;</strong></span></div>
+<strong><span style="font-size: 10pt;">2017</span></strong></td>
+<td width="592" height="80">
+<p><span style="font-size: 10pt;"><a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/16761928221487223715.pdf" target="_blank">1st</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/1489553831487223752.pdf" target="_blank">2nd</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/6867458831488435370.pdf" target="_blank">3rd</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/15366628751488435411.pdf" target="_blank">4th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/60441234271488435446.pdf" target="_blank">5th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/77987201021489753657.pdf" target="_blank">6th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/072017.pdf" target="_blank">7th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/082017.pdf" target="_blank">8th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/092017.pdf" target="_blank">9th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/102017.pdf" target="_blank">10th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/112017.pdf" target="_blank">11th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/122017.pdf" target="_blank">12th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/132017.pdf" target="_blank">13th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/142017.pdf" target="_blank">14th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/152017.pdf" target="_blank">15th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/162017.pdf" target="_blank">16th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/172017.pdf" target="_blank">17th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/182017.pdf" target="_blank">18th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/192017.pdf" target="_blank">19th</a></span></p>
+<p><span style="font-size: 10pt;"><a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/202017.pdf" target="_blank">20th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/212017.pdf" target="_blank">21st</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/76224562731499776651.pdf" target="_blank">22nd</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/232017.pdf" target="_blank">23rd </a><a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/242017.pdf" target="_blank">24th&nbsp;</a><a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/252017.pdf" target="_blank">25th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/262017.pdf" target="_blank">26th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/272017.pdf" target="_blank">27th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/282017.pdf" target="_blank">28th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/292017.pdf" target="_blank">29th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/302017.pdf">30th</a>&nbsp;<a title="31st" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/51763589431504854769.pdf" target="_blank">31st</a>&nbsp;<a title="32nd" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/86234916091504855728.pdf" target="_blank">32nd</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/332017.pdf" target="_blank">33rd</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/342017.pdf" target="_blank">34th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/352017.pdf" target="_blank">35th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/362017.pdf" target="_blank">36th</a>&nbsp;</span></p>
+<p><span style="font-size: 10pt;"><a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/372017.pdf" target="_blank">37th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/382017.pdf" target="_blank">38th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/392017.pdf" target="_blank">39th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/402017.pdf" target="_blank">40th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/412017.pdf" target="_blank">41th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/422017.pdf" target="_blank">42th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/432017.pdf" target="_blank">43rd</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/442017.pdf" target="_blank">44th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/452017.pdf" target="_blank">45th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/462017.pdf" target="_blank">46th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/472017.pdf" target="_blank">47th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/482017.pdf" target="_blank">48th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/492017.pdf" target="_blank">49th</a>&nbsp;&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/502017.pdf" target="_blank">50th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/512017.pdf" target="_blank">51st</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/522017.pdf" target="_blank">52nd</a></span></p>
+</td>
+</tr>
+<tr>
+<td style="text-align: center;" width="171" height="80">
+<div class="style9" align="center"><strong><span style="font-size: 10pt;">2016</span></strong></div>
+</td>
+<td width="592" height="80">
+<p><span style="font-size: 10pt;"><a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/90928316461465987313.pdf">1st&nbsp;</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/6606507871465987350.pdf">2nd</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/2609129231465987381.pdf">3rd</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/27847935961465987415.pdf">4th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/44784235121465987444.pdf">5th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/70863384721465987475.pdf">6th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/1544826741465987503.pdf">7th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/68623290411465987526.pdf">8th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2016/9th_wk16.pdf">9th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2016/10th_wk16.pdf">10th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2016/11th_wk16.pdf">11th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2016/12th_wk16.pdf">12th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2016/13th_wk16.pdf">13th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2016/rcntobrk.pdf">14th</a>&nbsp;<a href="https://idsp.mohfw.gov.in/WriteReadData/l892s/25655158311465983344.pdf" target="_blank">15th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/99240760141465983634.pdf">16th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/99171777471465983686.pdf">17th</a>&nbsp;<a href="http://www.idsp.mohfw.gov.in/WriteReadData/l892s/72914162941466750136.pdf">18th</a>&nbsp;<a href="http://www.idsp.mohfw.gov.in/WriteReadData/l892s/95133348011466750283.pdf">19th</a>&nbsp;</span></p>
+<p><span style="font-size: 10pt;"><a href="http://www.idsp.mohfw.gov.in/WriteReadData/l892s/2958396131466750320.pdf">20th</a>&nbsp;<a href="http://www.idsp.mohfw.gov.in/WriteReadData/l892s/24529831491467368085.pdf">21st</a>&nbsp;<a href="http://www.idsp.mohfw.gov.in/WriteReadData/l892s/73651938401470919034.pdf">22nd</a>&nbsp;<a href="http://www.idsp.mohfw.gov.in/WriteReadData/l892s/1017710531470919065.pdf">23rd</a>&nbsp;<a href="http://www.idsp.mohfw.gov.in/WriteReadData/l892s/66156980721470919091.pdf">24th</a>&nbsp;<a style="font-size: 10pt;" href="http://www.idsp.mohfw.gov.in/WriteReadData/l892s/72219634171470919115.pdf">25th</a>&nbsp;<a style="font-size: 10pt;" href="http://www.idsp.mohfw.gov.in/WriteReadData/l892s/33166532671470919134.pdf">26th</a>&nbsp;<a style="font-size: 10pt;" href="http://www.idsp.mohfw.gov.in/WriteReadData/l892s/69286944421470997079.pdf">27th</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/81165166051471513557.pdf">28th</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/90160646731472206250.pdf">29th</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/31559774371473068473.pdf" target="_blank">30th</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/58448966271473417376.pdf" target="_blank">31st</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/322016.pdf" target="_blank">32nd</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/332016.pdf" target="_blank">33rd</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/342016.pdf" target="_blank">34th</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/352016.pdf" target="_blank">35th</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/362016.pdf" target="_blank">36th</a>&nbsp;&nbsp;</span></p>
+<p><span style="font-size: 10pt;"><a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/372016.pdf" target="_blank">37th</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/382016.pdf" target="_blank">38th</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/392016.pdf">39th</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/402016.pdf" target="_blank">40th</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/23840262681481707331.pdf" target="_blank">41st</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/92950886071481706669.pdf" target="_blank">42nd</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/432016.pdf" target="_blank">43rd</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/442016.pdf" target="_blank">44th</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/452016.pdf" target="_blank">45th</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/462016.pdf" target="_blank">46th</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/472016.pdf" target="_blank">47th</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/482016.pdf" target="_blank">48th</a>&nbsp;<a style="font-size: 10pt;" href="http://idsp.mohfw.gov.in/WriteReadData/l892s/492016.pdf" target="_blank">49th</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/502016.pdf" target="_blank">50th</a>&nbsp;</span></p>
+<p><span style="font-size: 10pt;"><a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/512016.pdf" target="_blank">51st</a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/l892s/89800766661487223603.pdf" target="_blank">52nd</a></span></p>
+</td>
+</tr>
+<tr>
+<td style="text-align: center;" width="171" height="80">
+<div class="style9" align="center"><strong><span style="font-size: 10pt;">&nbsp;</span></strong></div>
+<strong><span style="font-size: 10pt;">2015</span></strong></td>
+<td width="592" height="80"><a title="1st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/1st_wk15.pdf" target="_blank"><span style="font-size: small;">1st</span></a>&nbsp; <a title="2nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/2nd_wk15.pdf" target="_blank"><span style="font-size: small;">2nd</span></a>&nbsp; <a title="3rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/3rd_wk15.pdf" target="_blank"><span style="font-size: small;">3rd</span></a>&nbsp; <a title="4th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/4th_wk15.pdf" target="_blank"><span style="font-size: small;">4th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/5th_wk15.pdf" target="_blank"><span style="font-size: small;">5th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/6th_wk15.pdf" target="_blank"><span style="font-size: small;">6th</span></a>&nbsp; <a title="7th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/7th_wk15.pdf" target="_blank"><span style="font-size: small;">7th</span></a>&nbsp; <a title="8th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/8th_wk15.pdf" target="_blank"><span style="font-size: small;">8th</span></a>&nbsp; <a title="9th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/9th_wk15.pdf" target="_blank"><span style="font-size: small;">9th</span></a>&nbsp; <a title="10th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/10th_wk15.pdf" target="_blank"><span style="font-size: small;">10th</span></a>&nbsp; <a title="11th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/11th_wk15.pdf" target="_blank"><span style="font-size: small;">11th</span></a>&nbsp; <a title="12th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/12th_wk15.pdf" target="_blank"><span style="font-size: small;">12th</span></a>&nbsp; <a title="13th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/13th_wk15.pdf" target="_blank"><span style="font-size: small;">13th</span></a>&nbsp; <a title="14th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/14th_wk15.pdf" target="_blank"><span style="font-size: small;">14th</span></a>&nbsp; <a title="15th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/15th_wk15.pdf" target="_blank"><span style="font-size: small;">15th</span></a>&nbsp; <a title="16th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/16th_wk15.pdf" target="_blank"><span style="font-size: small;">16th</span></a>&nbsp; <a title="17th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/17th_wk15.pdf" target="_blank"><span style="font-size: small;">17th</span></a>&nbsp; <a title="18th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/18th_wk15.pdf" target="_blank"><span style="font-size: small;">18th</span></a>&nbsp; <a title="19th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/19th_wk15.pdf" target="_blank"><span style="font-size: small;">19th</span></a>&nbsp; <a title="20th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/20th_wk15.pdf" target="_blank"><span style="font-size: small;">20th</span></a>&nbsp; <a title="21st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/21st_wk15.pdf" target="_blank"><span style="font-size: small;">21st</span></a>&nbsp; <a title="22nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/22nd_wk15.pdf" target="_blank"><span style="font-size: small;">22nd</span></a>&nbsp; <a title="23rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/23rd_wk15.pdf" target="_blank"><span style="font-size: small;">23rd</span></a>&nbsp; <a title="24th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/24th_wk15.pdf" target="_blank"><span style="font-size: small;">24th</span></a>&nbsp; <a title="25th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/25th_wk15.pdf" target="_blank"><span style="font-size: small;">25th</span></a>&nbsp; <a title="26th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/26th_wk15.pdf" target="_blank"><span style="font-size: small;">26th</span></a>&nbsp; <a title="27th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/27th_wk15.pdf" target="_blank"><span style="font-size: small;">27th</span></a>&nbsp; <a title="28th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/28th_wk15.pdf" target="_blank"><span style="font-size: small;">28th</span></a>&nbsp; <a title="29th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/29th_wk15.pdf" target="_blank"><span style="font-size: small;">29th</span></a>&nbsp; <a title="30th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/30th_wk15.pdf" target="_blank"><span style="font-size: small;">30th</span></a>&nbsp; <a title="31st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/31st_wk15.pdf" target="_blank"><span style="font-size: small;">31st</span></a>&nbsp; <a title="32nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/32nd_wk15.pdf" target="_blank"><span style="font-size: small;">32nd</span></a>&nbsp; <a title="33rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/33rd_wk15.pdf" target="_blank"><span style="font-size: small;">33rd</span></a>&nbsp; <a title="34th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/34th_wk15.pdf" target="_blank"><span style="font-size: small;">34th</span></a>&nbsp; <a title="35th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/35th_wk15.pdf" target="_blank"><span style="font-size: small;">35th</span></a>&nbsp; <a title="36th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/36th_wk15.pdf" target="_blank"><span style="font-size: small;">36th</span></a>&nbsp; <a title="37th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/37th_wk15.pdf" target="_blank"><span style="font-size: small;">37th</span></a>&nbsp; <a title="38th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/38th_wk15.pdf" target="_blank"><span style="font-size: small;">38th</span></a>&nbsp; <a title="39th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/39th_wk15.pdf" target="_blank"><span style="font-size: small;">39th</span></a>&nbsp; <a title="40th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/40th_wk15.pdf" target="_blank"><span style="font-size: small;">40th</span></a>&nbsp; <a title="41st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/41st_wk15.pdf" target="_blank"><span style="font-size: small;">41st</span></a>&nbsp; <a title="42nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/42nd_wk15.pdf" target="_blank"><span style="font-size: small;">42nd</span></a>&nbsp; <a title="43rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/43rd_wk15.pdf" target="_blank"><span style="font-size: small;">43rd</span></a>&nbsp; <a title="44th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/44th_wk15.pdf" target="_blank"><span style="font-size: small;">44th</span></a>&nbsp; <a title="45th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/45th_wk15.pdf" target="_blank"><span style="font-size: small;">45th</span></a>&nbsp; <a title="46th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/46th_wk15.pdf" target="_blank"><span style="font-size: small;">46th</span></a>&nbsp; <a title="47th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/47th_wk15.pdf" target="_blank"><span style="font-size: small;">47th</span></a>&nbsp; <a title="48th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/48th_wk15.pdf" target="_blank"><span style="font-size: small;">48th</span></a>&nbsp; <a title="49th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/49th_wk15.pdf" target="_blank"><span style="font-size: small;">49th</span></a>&nbsp; <a title="50th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/50th_wk15.pdf" target="_blank"><span style="font-size: small;">50th</span></a>&nbsp; <a title="51st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/51st_wk15.pdf" target="_blank"><span style="font-size: small;">51st</span></a>&nbsp; <a title="52nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/52nd_wk15.pdf" target="_blank"><span style="font-size: small;">52nd</span></a>&nbsp; <a title="53rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2015/53rd_wk15.pdf" target="_blank"><span style="font-size: small;">53rd</span></a>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;" width="171" height="80">
+<div class="style9" align="center"><strong><span style="font-size: 10pt;">2014</span></strong></div>
+</td>
+<td width="592" height="80"><a title="1st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/1st_wk14.pdf" target="_blank"><span style="font-size: small;">1st</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/2nd_wk14.pdf" target="_blank"><span style="font-size: small;">2nd</span></a>&nbsp; <a title="3rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/3rd_wk14.pdf" target="_blank"><span style="font-size: small;">3rd</span></a>&nbsp; <a title="4th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/4th_wk14.pdf" target="_blank"><span style="font-size: small;">4th</span></a>&nbsp; <a title="5th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/5th_wk14.pdf" target="_blank"><span style="font-size: small;">5th</span></a>&nbsp; <a title="6th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/6th_wk14.pdf" target="_blank"><span style="font-size: small;">6th</span></a>&nbsp; <a title="7th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/7th_wk14.pdf" target="_blank"><span style="font-size: small;">7th</span></a>&nbsp; <a title="8th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/8th_wk14.pdf" target="_blank"><span style="font-size: small;">8th</span></a>&nbsp; <a title="9th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/9th_wk14.pdf" target="_blank"><span style="font-size: small;">9th</span></a>&nbsp; <a title="10th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/10th_wk14.pdf" target="_blank"><span style="font-size: small;">10th</span></a>&nbsp; <a title="11th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/11th_wk14.pdf" target="_blank"><span style="font-size: small;">11th</span></a>&nbsp; <a title="12th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/12th_wk14.pdf" target="_blank"><span style="font-size: small;">12th</span></a>&nbsp; <a title="13th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/13th_wk14.pdf" target="_blank"><span style="font-size: small;">13th</span></a>&nbsp; <a title="14th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/14th_wk14.pdf" target="_blank"><span style="font-size: small;">14th</span></a>&nbsp; <a title="15th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/15th_wk14.pdf" target="_blank"><span style="font-size: small;">15th</span></a>&nbsp; <a title="16th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/16th_wk14.pdf" target="_blank"><span style="font-size: small;">16th</span></a>&nbsp; <a title="17th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/17th_wk14.pdf" target="_blank"><span style="font-size: small;">17th</span></a>&nbsp; <a title="18th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/18th_wk14.pdf" target="_blank"><span style="font-size: small;">18th</span></a>&nbsp; <a title="19th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/19th_wk14.pdf" target="_blank"><span style="font-size: small;">19th</span></a>&nbsp; <a title="20th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/20th_wk14.pdf" target="_blank"><span style="font-size: small;">20th</span></a>&nbsp; <a title="21st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/21st_wk14.pdf" target="_blank"><span style="font-size: small;">21st</span></a>&nbsp; <a title="22nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/22nd_wk14.pdf" target="_blank"><span style="font-size: small;">22nd</span></a>&nbsp; <a title="23rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/23rd_wk14.pdf" target="_blank"><span style="font-size: small;">23rd</span></a>&nbsp; <a title="24th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/24th_wk14.pdf" target="_blank"><span style="font-size: small;">24th</span></a>&nbsp; <a title="25th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/25th_wk14.pdf" target="_blank"><span style="font-size: small;">25th</span></a>&nbsp; <a title="26th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/26th_wk14.pdf" target="_blank"><span style="font-size: small;">26th</span></a>&nbsp; <a title="27th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/27th_wk14.pdf" target="_blank"><span style="font-size: small;">27th</span></a>&nbsp; <a title="28th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/28th_wk14.pdf" target="_blank"><span style="font-size: small;">28th</span></a>&nbsp; <a title="29th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/29th_wk14.pdf" target="_blank"><span style="font-size: small;">29th</span></a>&nbsp; <a title="30th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/30th_wk14.pdf" target="_blank"><span style="font-size: small;">30th</span></a>&nbsp; <a title="31st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/31st_wk14.pdf" target="_blank"><span style="font-size: small;">31st</span></a>&nbsp; <a title="32nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/32nd_wk14.pdf" target="_blank"><span style="font-size: small;">32nd</span></a>&nbsp; <a title="33rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/33rd_wk14.pdf" target="_blank"><span style="font-size: small;">33rd</span></a>&nbsp; <a title="34th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/34th_wk14.pdf" target="_blank"><span style="font-size: small;">34th</span></a>&nbsp; <a title="35th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/35th_wk14.pdf" target="_blank"><span style="font-size: small;">35th</span></a>&nbsp; <a title="36th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/36th_wk14.pdf" target="_blank"><span style="font-size: small;">36th</span></a>&nbsp; <a title="37th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/37th_wk14.pdf" target="_blank"><span style="font-size: small;">37th</span></a>&nbsp; <a title="38th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/38th_wk14.pdf" target="_blank"><span style="font-size: small;">38th</span></a>&nbsp; <a title="39th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/39th_wk14.pdf" target="_blank"><span style="font-size: small;">39th</span></a>&nbsp; <a title="40th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/40th_wk14.pdf" target="_blank"><span style="font-size: small;">40th</span></a>&nbsp; <a title="41st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/41st_wk14.pdf" target="_blank"><span style="font-size: small;">41st</span></a>&nbsp; <a title="42nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/42nd_wk14.pdf" target="_blank"><span style="font-size: small;">42nd</span></a>&nbsp; <a title="43rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/43rd_wk14.pdf" target="_blank"><span style="font-size: small;">43rd</span></a>&nbsp; <a title="44th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/44th_wk14.pdf" target="_blank"><span style="font-size: small;">44th</span></a>&nbsp; <a title="45th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/45th_wk14.pdf" target="_blank"><span style="font-size: small;">45th</span></a>&nbsp; <a title="46th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/46th_wk14.pdf" target="_blank"><span style="font-size: small;">46th</span></a>&nbsp; <a title="47th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/47th_wk14.pdf" target="_blank"><span style="font-size: small;">47th</span></a>&nbsp; <a title="48th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/48th_wk14.pdf" target="_blank"><span style="font-size: small;">48th</span></a>&nbsp; <a title="49th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/49th_wk14.pdf" target="_blank"><span style="font-size: small;">49th</span></a>&nbsp; <a title="50th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/50th_wk14.pdf" target="_blank"><span style="font-size: small;">50th</span></a>&nbsp; <a title="51st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/51st_wk14.pdf" target="_blank"><span style="font-size: small;">51st</span></a>&nbsp; <a title="52nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2014/52nd_wk14.pdf" target="_blank"><span style="font-size: small;">52nd</span></a>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;" height="80">
+<div class="style9" align="center"><strong><span style="font-size: 10pt;">2013</span></strong></div>
+</td>
+<td height="80"><a title="1st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/1st_wk13.pdf" target="_blank"><span style="font-size: small;">1st</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/2nd_wk13.pdf" target="_blank"><span style="font-size: small;">2nd</span></a>&nbsp; <a title="3rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/3rd_wk13.pdf" target="_blank"><span style="font-size: small;">3rd</span></a>&nbsp; <a title="4th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/4th_wk13.pdf" target="_blank"><span style="font-size: small;">4th</span></a>&nbsp; <a title="5th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/5th_wk13.pdf" target="_blank"><span style="font-size: small;">5th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/6th_wk13.pdf" target="_blank"><span style="font-size: small;">6th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/7th_wk13.pdf" target="_blank"><span style="font-size: small;">7th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/8th_wk13.pdf" target="_blank"><span style="font-size: small;">8th</span></a>&nbsp; <a href="https://drive.google.com/file/d/1KnuWspKlRV2bkOO0iCOWJ3WNGd3UuQr_/view?usp=sharing" target="_blank"><span style="font-size: small;">9th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/10th_wk13.pdf" target="_blank"><span style="font-size: small;">10th</span></a>&nbsp; <a title="11th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/11th_wk13.pdf" target="_blank"><span style="font-size: small;">11th</span></a>&nbsp; <a title="12th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/12th_wk13.pdf" target="_blank"><span style="font-size: small;">12th</span></a>&nbsp; <a title="13th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/13th_wk13.pdf" target="_blank"><span style="font-size: small;">13th</span></a>&nbsp; <a title="14th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/14th_wk13.pdf" target="_blank"><span style="font-size: small;">14th</span></a>&nbsp; <a title="15th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/15th_wk13.pdf" target="_blank"><span style="font-size: small;">15th</span></a>&nbsp; <a title="16th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/16th_wk13.pdf" target="_blank"><span style="font-size: small;">16th</span></a>&nbsp; <a title="17th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/17th_wk13.pdf" target="_blank"><span style="font-size: small;">17th</span></a>&nbsp; <a title="18th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/18th_wk13.pdf" target="_blank"><span style="font-size: small;">18th</span></a>&nbsp; <a title="19th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/19th_wk13.pdf" target="_blank"><span style="font-size: small;">19th</span></a>&nbsp; <a title="20th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/20th_wk13.pdf" target="_blank"><span style="font-size: small;">20th</span></a>&nbsp; <a title="21st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/21st_wk13.pdf" target="_blank"><span style="font-size: small;">21st</span></a>&nbsp; <a title="22nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/22nd_wk13.pdf" target="_blank"><span style="font-size: small;">22nd</span></a>&nbsp; <a title="23rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/23rd_wk13.pdf" target="_blank"><span style="font-size: small;">23rd</span></a>&nbsp; <a title="24th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/24th_wk13.pdf" target="_blank"><span style="font-size: small;">24th</span></a>&nbsp; <a title="25th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/25th_wk13.pdf" target="_blank"><span style="font-size: small;">25th</span></a>&nbsp; <a title="26th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/26th_wk13.pdf" target="_blank"><span style="font-size: small;">26th</span></a>&nbsp; <a title="27th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/27th_wk13.pdf" target="_blank"><span style="font-size: small;">27th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/28th_wk13.pdf" target="_blank"><span style="font-size: small;">28th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/29th_wk13.pdf" target="_blank"><span style="font-size: small;">29th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/30th_wk13.pdf" target="_blank"><span style="font-size: small;">30th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/31st_wk13.pdf" target="_blank"><span style="font-size: small;">31st</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/32nd_wk13.pdf" target="_blank"><span style="font-size: small;">32nd</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/33rd_wk13.pdf" target="_blank"><span style="font-size: small;">33rd</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/34th_wk13.pdf" target="_blank"><span style="font-size: small;">34th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/35th_wk13.pdf" target="_blank"><span style="font-size: small;">35th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/36th_wk13.pdf" target="_blank"><span style="font-size: small;">36th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/37th_wk13.pdf" target="_blank"><span style="font-size: small;">37th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/38th_wk13.pdf" target="_blank"><span style="font-size: small;">38th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/39th_wk13.pdf" target="_blank"><span style="font-size: small;">39th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/40th_wk13.pdf" target="_blank"><span style="font-size: small;">40th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/41st_wk13.pdf" target="_blank"><span style="font-size: small;">41st</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/42nd_wk13.pdf" target="_blank"><span style="font-size: small;">42nd</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/43rd_wk13.pdf" target="_blank"><span style="font-size: small;">43rd</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/44th_wk13.pdf" target="_blank"><span style="font-size: small;">44th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/45th_wk13.pdf" target="_blank"><span style="font-size: small;">45th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/46th_wk13.pdf" target="_blank"><span style="font-size: small;">46th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/47th_wk13.pdf" target="_blank"><span style="font-size: small;">47th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/48th_wk13.pdf" target="_blank"><span style="font-size: small;">48th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/49th_wk13.pdf" target="_blank"><span style="font-size: small;">49th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/50th_wk13.pdf" target="_blank"><span style="font-size: small;">50th</span></a>&nbsp;<a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/51st_wk13.pdf" target="_blank"><span style="font-size: small;">51st</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2013/52nd_wk13.pdf" target="_blank"><span style="font-size: small;">52nd</span></a></td>
+</tr>
+<tr>
+<td style="text-align: center;" height="80">
+<div class="style9" align="center"><strong><span style="font-size: 10pt;">2012</span></strong></div>
+</td>
+<td height="80"><a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/1st_wk12.pdf" target="_blank"><span style="font-size: small;">1st</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/2nd_wk12.pdf" target="_blank"><span style="font-size: small;">2nd</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/3rd_wk12.pdf" target="_blank"><span style="font-size: small;">3rd</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/4th_wk12.pdf" target="_blank"><span style="font-size: small;">4th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/5th_wk12.pdf" target="_blank"><span style="font-size: small;">5th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/6th_wk12.pdf" target="_blank"><span style="font-size: small;">6th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/7th_wk12.pdf" target="_blank"><span style="font-size: small;">7th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/8th_wk12.pdf" target="_blank"><span style="font-size: small;">8th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/9th_wk12.pdf" target="_blank"><span style="font-size: small;">9th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/10th_wk12.pdf" target="_blank"><span style="font-size: small;">10th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/11th_wk12.pdf" target="_blank"><span style="font-size: small;">11th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/12th_wk12.pdf" target="_blank"><span style="font-size: small;">12th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/13th_wk12.pdf" target="_blank"><span style="font-size: small;">13th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/14th_wk12.pdf" target="_blank"><span style="font-size: small;">14th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/15th_wk12.pdf" target="_blank"><span style="font-size: small;">15th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/16th_wk12.pdf" target="_blank"><span style="font-size: small;">16th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/17th_wk12.pdf" target="_blank"><span style="font-size: small;">17th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/18th_wk12.pdf" target="_blank"><span style="font-size: small;">18th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/19th_wk12.pdf" target="_blank"><span style="font-size: small;">19th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/20th_wk12.pdf" target="_blank"><span style="font-size: small;">20th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/21st_wk12.pdf" target="_blank"><span style="font-size: small;">21st</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/22nd_wk12.pdf" target="_blank"><span style="font-size: small;">22nd</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/23rd_wk12.pdf" target="_blank"><span style="font-size: small;">23rd</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/24th_wk12.pdf" target="_blank"><span style="font-size: small;">24th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/25th_wk12.pdf" target="_blank"><span style="font-size: small;">25th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/26th_wk12.pdf" target="_blank"><span style="font-size: small;">26th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/27th_wk12.pdf" target="_blank"><span style="font-size: small;">27th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/28th_wk12.pdf" target="_blank"><span style="font-size: small;">28th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/29th_wk12.pdf" target="_blank"><span style="font-size: small;">29th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/30th_wk12.pdf" target="_blank"><span style="font-size: small;">30th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/31st_wk12.pdf" target="_blank"><span style="font-size: small;">31st</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/32nd_wk12.pdf" target="_blank"><span style="font-size: small;">32nd</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/33rd_wk12.pdf" target="_blank"><span style="font-size: small;">33rd</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/34th_wk12.pdf" target="_blank"><span style="font-size: small;">34th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/35th_wk12.pdf" target="_blank"><span style="font-size: small;">35th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/36th_wk12.pdf" target="_blank"><span style="font-size: small;">36th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/37th_wk12.pdf" target="_blank"><span style="font-size: small;">37th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/38th_wk12.pdf" target="_blank"><span style="font-size: small;">38th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/39th_wk12.pdf" target="_blank"><span style="font-size: small;">39th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/40th_wk12.pdf" target="_blank"><span style="font-size: small;">40th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/41st_wk12.pdf" target="_blank"><span style="font-size: small;">41st</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/42nd_wk12.pdf" target="_blank"><span style="font-size: small;">42nd</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/43rd_wk12.pdf" target="_blank"><span style="font-size: small;">43rd</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/44th_wk12.pdf" target="_blank"><span style="font-size: small;">44th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/45th_wk12.pdf" target="_blank"><span style="font-size: small;">45th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/46th_wk12.pdf" target="_blank"><span style="font-size: small;">46th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/47th_wk12.pdf" target="_blank"><span style="font-size: small;">47th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/48th_wk12.pdf" target="_blank"><span style="font-size: small;">48th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/49th_wk12.pdf" target="_blank"><span style="font-size: small;">49th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/50th_wk12.pdf" target="_blank"><span style="font-size: small;">50th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/51st_wk12.pdf" target="_blank"><span style="font-size: small;">51st</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2012/52nd_wk12.pdf" target="_blank"><span style="font-size: small;">52nd</span></a></td>
+</tr>
+<tr>
+<td style="text-align: center;" height="80">
+<div class="style9" align="center"><strong><span style="font-size: 10pt;">2011</span></strong></div>
+</td>
+<td height="80"><a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/1st_wk11.pdf" target="_blank"><span style="font-size: small;">1st</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/2nd_wk11.pdf" target="_blank"><span style="font-size: small;">2nd</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/3rd_wk11.pdf" target="_blank"><span style="font-size: small;">3rd</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/4th_wk11.pdf" target="_blank"><span style="font-size: small;">4th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/5th_wk11.pdf" target="_blank"><span style="font-size: small;">5th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/6th_wk11.pdf" target="_blank"><span style="font-size: small;">6th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/7th_wk11.pdf" target="_blank"><span style="font-size: small;">7th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/8th_wk11.pdf" target="_blank"><span style="font-size: small;">8th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/9th_wk11.pdf" target="_blank"><span style="font-size: small;">9th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/10th_wk11.pdf" target="_blank"><span style="font-size: small;">10th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/11th_wk11.pdf" target="_blank"><span style="font-size: small;">11th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/12th_wk11.pdf" target="_blank"><span style="font-size: small;">12th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/13th_wk11.pdf" target="_blank"><span style="font-size: small;">13th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/14th_wk11.pdf" target="_blank"><span style="font-size: small;">14th</span></a>&nbsp; <a href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/15th_wk11.pdf" target="_blank"><span style="font-size: small;">15th</span></a>&nbsp; <a title="16th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/16th_wk11.pdf" target="_blank"><span style="font-size: small;">16th</span></a>&nbsp; <a title="17th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/17th_wk11.pdf" target="_blank"><span style="font-size: small;">17th</span></a>&nbsp; <a title="18th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/18th_wk11.pdf" target="_blank"><span style="font-size: small;">18th</span></a>&nbsp; <a title="19th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/19th_wk11.pdf" target="_blank"><span style="font-size: small;">19th</span></a>&nbsp; <a title="20th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/20th_wk11.pdf" target="_blank"><span style="font-size: small;">20th</span></a>&nbsp; <a title="21st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/21st_wk11.pdf" target="_blank"><span style="font-size: small;">21st</span></a>&nbsp; <a title="22nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/22nd_wk11.pdf" target="_blank"><span style="font-size: small;">22nd</span></a>&nbsp; <a title="23rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/23rd_wk11.pdf" target="_blank"><span style="font-size: small;">23rd</span></a>&nbsp; <a title="24th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/24th_wk11.pdf" target="_blank"><span style="font-size: small;">24th</span></a>&nbsp; <a title="25th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/25th_wk11.pdf" target="_blank"><span style="font-size: small;">25th</span></a>&nbsp; <a title="26th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/26th_wk11.pdf" target="_blank"><span style="font-size: small;">26th</span></a>&nbsp; <a title="27th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/27th_wk11.pdf" target="_blank"><span style="font-size: small;">27th</span></a>&nbsp; <a title="28th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/28th_wk11.pdf" target="_blank"><span style="font-size: small;">28th</span></a>&nbsp; <a title="29th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/29th_wk11.pdf" target="_blank"><span style="font-size: small;">29th</span></a>&nbsp; <a title="30th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/30th_wk11.pdf" target="_blank"><span style="font-size: small;">30th</span></a>&nbsp; <a title="31st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/31st_wk11.pdf" target="_blank"><span style="font-size: small;">31st</span></a>&nbsp; <a title="32nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/32nd_wk11.pdf" target="_blank"><span style="font-size: small;">32nd</span></a>&nbsp; <a title="33rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/33rd_wk11.pdf" target="_blank"><span style="font-size: small;">33rd</span></a>&nbsp; <a title="34th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/34th_wk11.pdf" target="_blank"><span style="font-size: small;">34th</span></a>&nbsp; <a title="35th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/35th_wk11.pdf" target="_blank"><span style="font-size: small;">35th</span></a>&nbsp; <a title="36th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/36th_wk11.pdf" target="_blank"><span style="font-size: small;">36th</span></a>&nbsp; <a title="37th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/37th_wk11.pdf" target="_blank"><span style="font-size: small;">37th</span></a>&nbsp; <a title="38th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/38th_wk11.pdf" target="_blank"><span style="font-size: small;">38th</span></a>&nbsp; <a title="39th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/39th_wk11.pdf" target="_blank"><span style="font-size: small;">39th</span></a>&nbsp; <a title="40th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/40th_wk11.pdf" target="_blank"><span style="font-size: small;">40th</span></a>&nbsp; <a title="41st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/41st_wk11.pdf" target="_blank"><span style="font-size: small;">41st</span></a>&nbsp; <a title="42nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/42nd_wk11.pdf" target="_blank"><span style="font-size: small;">42nd</span></a>&nbsp; <a title="43rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/43rd_wk11.pdf" target="_blank"><span style="font-size: small;">43rd</span></a>&nbsp; <a title="44th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/44th_wk11.pdf" target="_blank"><span style="font-size: small;">44th</span></a>&nbsp; <a title="45th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/45th_wk11.pdf" target="_blank"><span style="font-size: small;">45th</span></a>&nbsp; <a title="46th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/46th_wk11.pdf" target="_blank"><span style="font-size: small;">46th</span></a>&nbsp; <a title="47th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/47th_wk11.pdf" target="_blank"><span style="font-size: small;">47th</span></a>&nbsp; <a title="48th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/48th_wk11.pdf" target="_blank"><span style="font-size: small;">48th</span></a>&nbsp; <a title="49th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/49th_wk11.pdf" target="_blank"><span style="font-size: small;">49th</span></a>&nbsp; <a title="50th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/50th_wk11.pdf" target="_blank"><span style="font-size: small;">50th</span></a>&nbsp; <a title="51st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2011/51st_wk11.pdf" target="_blank"><span style="font-size: small;">51st</span></a>&nbsp; <a href="https://drive.google.com/file/d/1GSvoxiD-RLrQIDWzMhZ9rXFlZpajfYRt/view?usp=sharing" target="_blank"><span style="font-size: small;">52nd</span>&nbsp;</a></td>
+</tr>
+<tr>
+<td style="text-align: center;" height="80">
+<div class="style9" align="center"><strong><span style="font-size: 10pt;">2010</span></strong></div>
+</td>
+<td height="80"><a title="1st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/1st_wk10.pdf" target="_blank"><span style="font-size: small;">1st</span></a>&nbsp; <a title="2nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/2nd_wk10.pdf" target="_blank"><span style="font-size: small;">2nd</span></a>&nbsp; <a title="3rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/3rd_wk10.pdf" target="_blank"><span style="font-size: small;">3rd</span></a>&nbsp; <a title="4th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/4th_wk10.pdf" target="_blank"><span style="font-size: small;">4th</span></a>&nbsp; <a title="5th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/5th_wk10.pdf" target="_blank"><span style="font-size: small;">5th</span></a>&nbsp; <a title="6th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/6th_wk10.pdf" target="_blank"><span style="font-size: small;">6th</span></a>&nbsp; <a title="7th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/7th_wk10.pdf" target="_blank"><span style="font-size: small;">7th</span></a>&nbsp; <a title="8th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/8th_wk10.pdf" target="_blank"><span style="font-size: small;">8th</span></a>&nbsp; <a title="9th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/9th_wk10.pdf" target="_blank"><span style="font-size: small;">9th</span></a>&nbsp; <a title="10th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/10th_wk10.pdf" target="_blank"><span style="font-size: small;">10th</span></a>&nbsp; <a title="11th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/11th_wk10.pdf" target="_blank"><span style="font-size: small;">11th</span></a>&nbsp; <a title="12th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/12th_wk10.pdf" target="_blank"><span style="font-size: small;">12th</span></a>&nbsp; <a title="13th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/13th_wk10.pdf" target="_blank"><span style="font-size: small;">13th</span></a>&nbsp; <a title="14th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/14th_wk10.pdf" target="_blank"><span style="font-size: small;">14th</span></a>&nbsp; <a title="15th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/15th_wk10.pdf" target="_blank"><span style="font-size: small;">15th</span></a>&nbsp; <a title="16th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/16th_wk10.pdf" target="_blank"><span style="font-size: small;">16th</span></a>&nbsp; <a title="17th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/17th_wk10.pdf" target="_blank"><span style="font-size: small;">17th</span></a>&nbsp; <a title="18th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/18th_wk10.pdf" target="_blank"><span style="font-size: small;">18th</span></a>&nbsp; <a title="19th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/19th_wk10.pdf" target="_blank"><span style="font-size: small;">19th</span></a>&nbsp; <a title="20th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/20th_wk10.pdf" target="_blank"><span style="font-size: small;">20th</span></a>&nbsp; <a title="21st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/21st_wk10.pdf" target="_blank"><span style="font-size: small;">21st</span></a>&nbsp; <a title="22nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/22nd_wk10.pdf" target="_blank"><span style="font-size: small;">22nd</span></a>&nbsp; <a title="23rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/23rd_wk10.pdf" target="_blank"><span style="font-size: small;">23rd</span></a>&nbsp; <a title="24th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/24th_wk10.pdf" target="_blank"><span style="font-size: small;">24th</span></a>&nbsp; <a title="25th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/25th_wk10.pdf" target="_blank"><span style="font-size: small;">25th</span></a>&nbsp; <a title="26th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/26th_wk10.pdf" target="_blank"><span style="font-size: small;">26th</span></a>&nbsp; <a title="27th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/27th_wk10.pdf" target="_blank"><span style="font-size: small;">27th</span></a>&nbsp; <a title="28th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/28th_wk10.pdf" target="_blank"><span style="font-size: small;">28th</span></a>&nbsp; <a title="29th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/29th_wk10.pdf" target="_blank"><span style="font-size: small;">29th</span></a>&nbsp; <a title="30th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/30th_wk10.pdf" target="_blank"><span style="font-size: small;">30th</span></a>&nbsp; <a title="31st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/31st_wk10.pdf" target="_blank"><span style="font-size: small;">31st</span></a>&nbsp; <a title="32nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/32nd_wk10.pdf" target="_blank"><span style="font-size: small;">32nd</span></a>&nbsp; <a title="33rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/33rd_wk10.pdf" target="_blank"><span style="font-size: small;">33rd</span></a>&nbsp; <a title="34th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/34th_wk10.pdf" target="_blank"><span style="font-size: small;">34th</span></a>&nbsp; <a title="35th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/35th_wk10.pdf" target="_blank"><span style="font-size: small;">35th</span></a>&nbsp; <a title="36th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/36th_wk10.pdf" target="_blank"><span style="font-size: small;">36th</span></a>&nbsp; <a title="37th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/37th_wk10_r.pdf" target="_blank"><span style="font-size: small;">37th</span></a>&nbsp; <a title="38th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/38th_wk10.pdf" target="_blank"><span style="font-size: small;">38th</span></a>&nbsp; <a title="39th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/39th_wk10.pdf" target="_blank"><span style="font-size: small;">39th</span></a>&nbsp; <a title="40th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/40th_wk10.pdf" target="_blank"><span style="font-size: small;">40th</span></a>&nbsp; <a title="41st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/41st_wk10.pdf" target="_blank"><span style="font-size: small;">41st</span></a>&nbsp; <a title="42nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/42nd_wk10.pdf" target="_blank"><span style="font-size: small;">42nd</span></a>&nbsp; <a title="43rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/43rd_wk10.pdf" target="_blank"><span style="font-size: small;">43rd</span></a>&nbsp; <a title="44th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/44th_wk10.pdf" target="_blank"><span style="font-size: small;">44th</span></a>&nbsp; <a title="45th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/45th_wk10.pdf" target="_blank"><span style="font-size: small;">45th</span></a>&nbsp; <a title="46th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/46th_wk10.pdf" target="_blank"><span style="font-size: small;">46th</span></a>&nbsp; <a title="47th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/47th_wk10.pdf" target="_blank"><span style="font-size: small;">47th</span></a>&nbsp; <a title="48th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/48th_wk10.pdf" target="_blank"><span style="font-size: small;">48th</span></a>&nbsp; <a title="49th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/49th_wk10.pdf" target="_blank"><span style="font-size: small;">49th</span></a>&nbsp; <a title="50th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/50th_wk10.pdf" target="_blank"><span style="font-size: small;">50th</span></a>&nbsp; <a title="51st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/51st_wk10.pdf" target="_blank"><span style="font-size: small;">51st</span></a>&nbsp; <a title="52nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/52nd_wk10.pdf" target="_blank"><span style="font-size: small;">52nd</span></a>&nbsp; <a title="53rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2010/53rd_wk10.pdf" target="_blank"><span style="font-size: small;">53rd</span></a></td>
+</tr>
+<tr>
+<td style="text-align: center;" height="80">&nbsp;<strong><span style="font-size: 10pt;">2009</span></strong></td>
+<td height="80"><span style="font-size: 10pt;"><span class="style6"><a title="25th" href="http://idsp.nic.in/WriteReadData/DOB2009/25_wkl_Revised.pdf" target="_blank">25th</a><span class="style6">&nbsp;</span> <a title="26th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/26wk_Final.pdf" target="_blank"><span style="font-size: small;">26th</span></a>&nbsp; <a title="27th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/27wk_final.pdf" target="_blank"><span style="font-size: small;">27th</span></a>&nbsp; <a title="28th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/28wk_final.pdf" target="_blank"><span style="font-size: small;">28th</span></a>&nbsp; <a title="29th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/29wk_final.pdf" target="_blank"><span style="font-size: small;">29th</span></a>&nbsp; <a title="30th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/30wk_final.pdf" target="_blank"><span style="font-size: small;">30th</span></a>&nbsp; <a title="31st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/31wk_Final.pdf" target="_blank"><span style="font-size: small;">31st</span></a>&nbsp; <a title="32nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/32wk_Final.pdf" target="_blank"><span style="font-size: small;">32nd</span></a>&nbsp; <a title="33rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/33wk_Final.pdf" target="_blank"><span style="font-size: small;">33rd</span></a>&nbsp; <a title="34th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/34wk_Final.pdf" target="_blank"><span style="font-size: small;">34th</span></a>&nbsp; <a title="35th" href="http://idsp.nic.in/WriteReadData/DOB2009/35wk_Final.pdf" target="_blank"><span style="font-size: small;">35th</span></a>&nbsp; <a title="36th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/36wk_Final.pdf" target="_blank"><span style="font-size: small;">36th</span></a>&nbsp; <a title="37th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/37wk_Final.pdf" target="_blank"><span style="font-size: small;">37th</span></a>&nbsp; <a title="38th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/38wk_Final.pdf" target="_blank"><span style="font-size: small;">38th</span></a>&nbsp; <a title="39th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/39wk_Final.pdf" target="_blank"><span style="font-size: small;">39th</span></a>&nbsp; <a title="40th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/40wk_Final.pdf" target="_blank"><span style="font-size: small;">40th</span></a>&nbsp; <a title="41st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/41wk_Final.pdf" target="_blank"><span style="font-size: small;">41st</span></a>&nbsp; <a title="42nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/42wk_Final.pdf" target="_blank"><span style="font-size: small;">42nd</span></a>&nbsp; <a title="43rd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/43wk_Final.pdf" target="_blank"><span style="font-size: small;">43rd</span></a>&nbsp; <a title="44th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/44wk_Final.pdf" target="_blank"><span style="font-size: small;">44th</span></a>&nbsp; <a title="45th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/45wk_Final.pdf" target="_blank"><span style="font-size: small;">45th</span></a>&nbsp; <a title="46th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/46wk_Final.pdf" target="_blank"><span style="font-size: small;">46th</span></a>&nbsp; <a title="47th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/47wk_Final.pdf" target="_blank"><span style="font-size: small;">47th</span></a>&nbsp; <a title="48th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/48wk_Final.pdf" target="_blank"><span style="font-size: small;">48th</span></a>&nbsp; <a title="49th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/49wk_Final.pdf" target="_blank"><span style="font-size: small;">49th</span></a>&nbsp; <a title="50th" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/50wk_Final.pdf" target="_blank"><span style="font-size: small;">50th</span></a>&nbsp; <a title="51st" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/51wk_Final.pdf" target="_blank"><span style="font-size: small;">51st</span></a>&nbsp; <a title="52nd" href="http://idsp.mohfw.gov.in/WriteReadData/DOB2009/52wk_Final.pdf" target="_blank"><span style="font-size: small;">52nd</span></a></span></span></td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p></div>
+            
+            </div>
+</div></div>
+</div>
+<div class="footer"><div class="bottom">
+	<div class="footer1">
+					<div class="footer-box">
+					<div class="footer-box-title">Disclaimer</div>
+					<div class="footer-box-link"><a title="Disclaimer" href="index1.php?lang=1&amp;level=0&amp;linkid=49&amp;lid=628"><img src="WriteReadData/p92g8/46655355991462273121.png" alt="Disclaimer" title="Disclaimer"/></a></div>
+				</div>
+								<div class="footer-box">
+					<div class="footer-box-title">Copyright Policy</div>
+					<div class="footer-box-link"><a title="Copyright Policy" href="index1.php?lang=1&amp;level=0&amp;linkid=50&amp;lid=629"><img src="WriteReadData/p92g8/57053829711462273142.png" alt="Copyright Policy" title="Copyright Policy"/></a></div>
+				</div>
+								<div class="footer-box">
+					<div class="footer-box-title">Hyper Linking Policy</div>
+					<div class="footer-box-link"><a title="Hyper Linking Policy" href="index1.php?lang=1&amp;level=0&amp;linkid=51&amp;lid=630"><img src="WriteReadData/p92g8/62625622501462273157.png" alt="Hyper Linking Policy" title="Hyper Linking Policy"/></a></div>
+				</div>
+								<div class="footer-box">
+					<div class="footer-box-title">Terms & Conditions</div>
+					<div class="footer-box-link"><a title="Terms & Conditions" href="index1.php?lang=1&amp;level=0&amp;linkid=52&amp;lid=631"><img src="WriteReadData/p92g8/92245502441462273173.png" alt="Terms & Conditions" title="Terms & Conditions"/></a></div>
+				</div>
+								<div class="footer-box">
+					<div class="footer-box-title">Community Reporting</div>
+					<div class="footer-box-link"><a title="Community Reporting" href="https://ihip.mohfw.gov.in/cbs/#/"><img src="WriteReadData/p92g8/57705137891764924628.png" alt="Community Reporting" title="Community Reporting"/></a></div>
+				</div>
+								<div class="footer-box">
+					<div class="footer-box-title">Privacy Policy</div>
+					<div class="footer-box-link"><a title="Privacy Policy" href="index1.php?lang=1&amp;level=0&amp;linkid=53&amp;lid=633"><img src="WriteReadData/p92g8/773390201462273192.png" alt="Privacy Policy" title="Privacy Policy"/></a></div>
+				</div>
+								<div class="footer-box">
+					<div class="footer-box-title">Accessibility Statement</div>
+					<div class="footer-box-link"><a title="Accessibility Statement" href="index1.php?lang=1&amp;level=0&amp;linkid=368&amp;lid=2869"><img src="WriteReadData/p92g8/19666624661462273286.png" alt="Accessibility Statement" title="Accessibility Statement"/></a></div>
+				</div>
+								<div class="footer-box">
+					<div class="footer-box-title footer-box-title_last">Web Information Manager</div>
+					<div class="footer-box-link"><a title="Web Information Manager" href="index1.php?lang=1&amp;level=0&amp;linkid=326&amp;lid=1698"><img src="WriteReadData/p92g8/7502428361462273305.png" alt="Web Information Manager" title="Web Information Manager"/></a></div>
+				</div>
+					</div>
+	<div id="hzlinebtm">
+		<img src="images/black-line-small.jpg" width="100%" height="2" alt="Ministry of Health  &amp; Family Welfare - Government of India" title="Ministry of Health  &amp; Family Welfare - Government of India"/>
+	</div>
+	<div class="footer2">
+		<div class="footer2-main">
+			<span class="footerspan_visitors">
+				<span class="visitorcounts">Visitors Since April 15, 2009: 9823991</span>
+				<span class="last_update_date">Website Last Updated On : April 06, 2026				</span>
+			</span>
+			<span class="footerspan_last_updated_time">
+				<a href="./brokenlinks.php?lang=1" target="_blank"><img src="images/b-link.jpg" width="120 %"  alt="Report Broken Links" class="bklink" /></a>
+				<!-- <a href="http://jigsaw.w3.org/css-validator/check/referer" target="_blank"><img src="images/vcss.gif"  alt="Valid CSS!" /></a>
+				<a href="http://validator.w3.org/check?uri=referer" target="_blank"><img src="images/valid-xhtml10.png" alt="Valid XHTML 1.0 Transitional"/></a> -->
+			</span>
+			<span class="footerspan">Hosted At <a href="http://www.nic.in" target="_blank"><img width="30" class="vertical_align_middle" src="images/nic.png" alt="NIC" title="NIC"/></a></span>
+			<span class="footerspan">
+				Content owned & Provided by "Integrated Disease Surveillance Programme" Ministry of Health & Family Welfare, Government of India <br> Designed and Developed by Center for Health Informatics 			</span>
+		</div>
+	</div>
+</div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+2026-04-16 14:04:58,209 - INFO - Loaded 23150 rows from data\cleaned\idsp_clean.csv
+2026-04-16 14:04:58,234 - INFO - State weekly series: 17118 rows
+2026-04-16 14:04:58,266 - INFO - State-level series saved to data\processed\state_features.csv
+2026-04-16 14:04:58,275 - INFO - National weekly series: 5978 rows, 21 diseases, years 2012–2025
+2026-04-16 14:04:58,286 - INFO - After completing index: 15288 rows
+2026-04-16 14:04:58,330 - INFO - Adding temporal features...
+2026-04-16 14:04:58,336 - INFO - Adding lag features...
+2026-04-16 14:04:58,360 - INFO - Adding rolling statistics...
+2026-04-16 14:04:58,449 - INFO - Adding trend features...
+2026-04-16 14:05:14,613 - INFO - Adding historical baseline features...
+2026-04-16 14:05:17,285 - INFO - Adding consecutive rising weeks...
+2026-04-16 14:05:17,500 - INFO - Dropped 21 rows where all lag features were NaN
+2026-04-16 14:05:17,865 - INFO - Feature matrix saved to data\processed\features.csv (shape: (15267, 54))
+2026-04-16 14:05:17,865 - INFO - ==================================================
+2026-04-16 14:05:17,865 - INFO - FEATURE ENGINEERING SUMMARY
+2026-04-16 14:05:17,865 - INFO - ==================================================
+2026-04-16 14:05:17,865 - INFO - Total rows: 15267
+2026-04-16 14:05:17,865 - INFO - Total columns: 54
+2026-04-16 14:05:17,866 - INFO - Diseases: 21
+2026-04-16 14:05:17,867 - INFO - Year range: 2012–2025
+2026-04-16 14:05:17,867 - INFO - Features: ['week_sin', 'week_cos', 'month', 'quarter', 'is_monsoon', 'is_post_monsoon', 'years_from_start', 'outbreak_count_lag_1', 'cases_lag_1', 'outbreak_count_lag_2', 'cases_lag_2', 'outbreak_count_lag_3', 'cases_lag_3', 'outbreak_count_lag_4', 'cases_lag_4', 'outbreak_count_lag_8', 'cases_lag_8', 'outbreak_count_lag_12', 'cases_lag_12', 'outbreak_count_lag_52', 'cases_lag_52', 'deaths_lag_1', 'deaths_lag_4', 'rolling_mean_4', 'rolling_std_4', 'rolling_max_4', 'rolling_min_4', 'rolling_sum_4', 'rolling_mean_8', 'rolling_std_8', 'rolling_max_8', 'rolling_min_8', 'rolling_sum_8', 'rolling_mean_12', 'rolling_std_12', 'rolling_max_12', 'rolling_min_12', 'rolling_sum_12', 'week_over_week_change', 'momentum_4', 'trend_slope_4', 'trend_slope_8', 'hist_mean_same_week', 'hist_std_same_week', 'hist_max_same_week', 'z_score_vs_hist', 'ratio_vs_hist', 'consecutive_rising_weeks']
+2026-04-16 14:05:17,867 - INFO - ==================================================
+2026-04-16 14:05:57,745 - INFO - Loading features from data\processed\features.csv...
+2026-04-16 14:05:57,809 - INFO - Training XGBoost models...
+2026-04-16 14:05:57,810 - INFO - Data split — Train: 11991, Val: 1092, Test: 2184
+2026-04-16 14:05:57,819 - INFO - Running walk-forward cross-validation...
+2026-04-16 14:05:59,470 - INFO - Fold 1 (val 2018): MAE=0.960, RMSE=1.663
+2026-04-16 14:05:59,782 - INFO - Fold 2 (val 2019): MAE=0.982, RMSE=1.665
+2026-04-16 14:06:00,033 - INFO - Fold 3 (val 2020): MAE=0.700, RMSE=1.042
+2026-04-16 14:06:00,344 - INFO - Fold 4 (val 2021): MAE=0.520, RMSE=0.884
+2026-04-16 14:06:00,664 - INFO - Fold 5 (val 2022): MAE=0.645, RMSE=1.298
+2026-04-16 14:06:00,665 - INFO - Walk-forward CV mean MAE: 0.761
+2026-04-16 14:06:00,666 - INFO - Training XGBoost point estimate model...
+2026-04-16 14:06:01,036 - INFO - Training quantile regression models...
+2026-04-16 14:06:04,225 - INFO - Test metrics — MAE: 1.148, RMSE: 2.432, MAPE: 53.0%
+2026-04-16 14:06:04,228 - INFO - Training Isolation Forest...
+2026-04-16 14:06:04,233 - INFO - Training IsolationForest on 11991 samples (contamination=0.05)
+2026-04-16 14:06:04,840 - INFO - IsolationForest test — Precision: 0.493, Recall: 0.154, F1: 0.235
+2026-04-16 14:06:04,977 - INFO - Models saved to models/
+2026-04-16 14:06:04,978 - INFO - Training pipeline completed successfully!
+2026-04-16 14:40:58,999 - INFO - Loading features from data\processed\features.csv...
+2026-04-16 14:40:59,081 - INFO - Excluded 6 rare diseases: ['Acute Flaccid Paralysis', 'Acute Respiratory Infection', 'Fever of Unknown Origin', 'Meningitis', 'Pertussis', 'Scrub Typhus']
+2026-04-16 14:40:59,082 - INFO - Training on 15 diseases: ['Acute Diarrheal Disease', 'Chickenpox', 'Chikungunya', 'Cholera', 'Dengue', 'Diphtheria', 'Encephalitis', 'Food Poisoning', 'Hepatitis', 'Influenza', 'Leptospirosis', 'Malaria', 'Measles', 'Other', 'Typhoid']
+2026-04-16 14:40:59,091 - INFO - Training XGBoost models...
+2026-04-16 14:41:00,371 - INFO - Data split — Train: 8565, Val: 780, Test: 1560
+2026-04-16 14:41:00,398 - INFO - Running walk-forward cross-validation...
+2026-04-16 14:41:01,936 - INFO - Fold 1 (val 2018): MAE=1.254, RMSE=1.963
+2026-04-16 14:41:02,080 - INFO - Fold 2 (val 2019): MAE=1.302, RMSE=1.979
+2026-04-16 14:41:02,253 - INFO - Fold 3 (val 2020): MAE=0.842, RMSE=1.214
+2026-04-16 14:41:02,441 - INFO - Fold 4 (val 2021): MAE=0.698, RMSE=1.051
+2026-04-16 14:41:02,601 - INFO - Fold 5 (val 2022): MAE=0.892, RMSE=1.516
+2026-04-16 14:41:02,601 - INFO - Walk-forward CV mean MAE: 0.998
+2026-04-16 14:41:02,603 - INFO - Training XGBoost point estimate model...
+2026-04-16 14:41:02,769 - INFO - Training quantile regression models...
+2026-04-16 14:41:04,212 - INFO - Naive baseline MAE: 2.4481 | XGBoost MAE: 1.541 | Improvement: 37.1%
+2026-04-16 14:41:04,286 - WARNING - Prediction bands are UNDER-COVERING test data
+2026-04-16 14:41:04,295 - INFO - Training Isolation Forest...
+2026-04-16 14:41:04,301 - INFO - Training IsolationForest on 8565 samples (contamination=0.05)
+2026-04-16 14:41:05,007 - INFO - Historical predictions saved -> data\processed\historical_predictions.csv
+2026-04-16 14:41:05,107 - INFO - Models saved to models/
+2026-04-16 14:41:05,109 - INFO - Report card saved to models\report_card.txt
+2026-04-16 14:41:05,110 - INFO - Training pipeline completed successfully!

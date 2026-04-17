@@ -1,0 +1,101 @@
+2026-04-16 10:33:04,698 - ERROR - Input file not found: data/extracted/test_sample.csv
+2026-04-16 10:33:04,698 - INFO - Please run the extraction pipeline first (src/extractor.py)
+2026-04-16 10:34:17,324 - INFO - Starting cleaning pipeline for data/extracted/test_sample.csv
+2026-04-16 10:34:17,421 - INFO - Loaded 6 records from data/extracted/test_sample.csv
+2026-04-16 10:34:17,422 - INFO - Initial rows: 6
+2026-04-16 10:34:17,425 - INFO - Normalizing disease names...
+2026-04-16 10:34:17,427 - INFO - Normalizing state names...
+2026-04-16 10:34:17,428 - INFO - Cleaning cases and deaths...
+2026-04-16 10:34:17,429 - INFO - Cleaning dates...
+2026-04-16 10:34:17,433 - INFO - Removing rows with both cases and deaths as 0 or NaN...
+2026-04-16 10:34:17,437 - INFO - Removed 0 rows with both cases and deaths as 0/NaN
+2026-04-16 10:34:17,437 - INFO - Deduplicating records...
+2026-04-16 10:34:17,437 - INFO - Before deduplication: 6 records
+2026-04-16 10:34:17,461 - INFO - After deduplication: 6 records (removed 0 duplicates)
+2026-04-16 10:34:17,461 - INFO - Saving disease mapping to data\cleaned\disease_mapping.json
+2026-04-16 10:34:17,462 - INFO - Saving cleaned data to data/cleaned/test_clean.csv
+2026-04-16 10:34:17,468 - INFO - ==================================================
+2026-04-16 10:34:17,469 - INFO - CLEANING SUMMARY
+2026-04-16 10:34:17,469 - INFO - ==================================================
+2026-04-16 10:34:17,469 - INFO - Initial rows: 6
+2026-04-16 10:34:17,469 - INFO - Final rows: 6
+2026-04-16 10:34:17,469 - INFO - Rows removed: 0
+2026-04-16 10:34:17,471 - INFO - 
+Top 10 diseases after normalization:
+2026-04-16 10:34:17,472 - INFO -   Dengue: 2 rows
+2026-04-16 10:34:17,472 - INFO -   Chickenpox: 2 rows
+2026-04-16 10:34:17,472 - INFO -   Acute Diarrheal Disease: 2 rows
+2026-04-16 10:34:17,472 - INFO - 
+Top 10 states after normalization:
+2026-04-16 10:34:17,473 - INFO -   Delhi: 2 rows
+2026-04-16 10:34:17,473 - INFO -   Karnataka: 2 rows
+2026-04-16 10:34:17,473 - INFO -   Arunachal Pradesh: 1 rows
+2026-04-16 10:34:17,473 - INFO -   Maharashtra: 1 rows
+2026-04-16 10:34:17,473 - INFO - 
+Cases summary:
+2026-04-16 10:34:17,473 - INFO -   Total cases: 575
+2026-04-16 10:34:17,474 - INFO -   Average cases per outbreak: 95.8
+2026-04-16 10:34:17,474 - INFO - 
+Deaths summary:
+2026-04-16 10:34:17,474 - INFO -   Total deaths: 60.0
+2026-04-16 10:34:17,475 - INFO -   Outbreaks with deaths: 2
+2026-04-16 10:34:17,475 - INFO - ==================================================
+2026-04-16 10:34:17,475 - INFO - Cleaning completed successfully!
+2026-04-16 10:34:17,475 - INFO - Output saved to: data/cleaned/test_clean.csv
+2026-04-16 10:34:17,475 - INFO - Disease mapping saved to: data/cleaned/disease_mapping.json
+2026-04-16 14:04:17,602 - INFO - Starting cleaning pipeline for data/extracted/raw_extracted.csv
+2026-04-16 14:04:17,761 - INFO - Loaded 24727 records from data/extracted/raw_extracted.csv
+2026-04-16 14:04:17,762 - INFO - Initial rows: 24727
+2026-04-16 14:04:17,762 - INFO - Normalizing disease names...
+2026-04-16 14:04:17,836 - INFO - Normalizing state names...
+2026-04-16 14:04:17,875 - INFO - Cleaning cases and deaths...
+2026-04-16 14:04:17,948 - INFO - Cleaning dates...
+2026-04-16 14:04:19,295 - INFO - Removing rows with both cases and deaths as 0 or NaN...
+2026-04-16 14:04:19,316 - INFO - Removed 587 rows with both cases and deaths as 0/NaN
+2026-04-16 14:04:19,316 - INFO - Deduplicating records...
+2026-04-16 14:04:19,316 - INFO - Before deduplication: 24140 records
+2026-04-16 14:04:19,373 - INFO - After deduplication: 23150 records (removed 990 duplicates)
+2026-04-16 14:04:19,377 - INFO - Saving disease mapping to data\cleaned\disease_mapping.json
+2026-04-16 14:04:19,408 - INFO - Saving cleaned data to data/cleaned/idsp_clean.csv
+2026-04-16 14:04:19,664 - INFO - ==================================================
+2026-04-16 14:04:19,664 - INFO - CLEANING SUMMARY
+2026-04-16 14:04:19,665 - INFO - ==================================================
+2026-04-16 14:04:19,665 - INFO - Initial rows: 24727
+2026-04-16 14:04:19,665 - INFO - Final rows: 23150
+2026-04-16 14:04:19,665 - INFO - Rows removed: 1577
+2026-04-16 14:04:19,668 - INFO - 
+Top 10 diseases after normalization:
+2026-04-16 14:04:19,668 - INFO -   Acute Diarrheal Disease: 5403 rows
+2026-04-16 14:04:19,669 - INFO -   Other: 3536 rows
+2026-04-16 14:04:19,669 - INFO -   Food Poisoning: 3440 rows
+2026-04-16 14:04:19,669 - INFO -   Dengue: 2376 rows
+2026-04-16 14:04:19,669 - INFO -   Measles: 1994 rows
+2026-04-16 14:04:19,669 - INFO -   Chickenpox: 1906 rows
+2026-04-16 14:04:19,670 - INFO -   Hepatitis: 1391 rows
+2026-04-16 14:04:19,670 - INFO -   Cholera: 724 rows
+2026-04-16 14:04:19,670 - INFO -   Chikungunya: 584 rows
+2026-04-16 14:04:19,670 - INFO -   Malaria: 529 rows
+2026-04-16 14:04:19,672 - INFO - 
+Top 10 states after normalization:
+2026-04-16 14:04:19,672 - INFO -   Maharashtra: 2263 rows
+2026-04-16 14:04:19,672 - INFO -   Karnataka: 2136 rows
+2026-04-16 14:04:19,672 - INFO -   Kerala: 1916 rows
+2026-04-16 14:04:19,672 - INFO -   Madhya Pradesh: 1456 rows
+2026-04-16 14:04:19,672 - INFO -   Tamil Nadu: 1430 rows
+2026-04-16 14:04:19,673 - INFO -   Bihar: 1338 rows
+2026-04-16 14:04:19,673 - INFO -   Assam: 1316 rows
+2026-04-16 14:04:19,673 - INFO -   Odisha: 1268 rows
+2026-04-16 14:04:19,673 - INFO -   Gujarat: 1199 rows
+2026-04-16 14:04:19,673 - INFO -   Uttar Pradesh: 1129 rows
+2026-04-16 14:04:19,673 - INFO - 
+Cases summary:
+2026-04-16 14:04:19,674 - INFO -   Total cases: 3451839041885300.0
+2026-04-16 14:04:19,675 - INFO -   Average cases per outbreak: 152736240791.4
+2026-04-16 14:04:19,676 - INFO - 
+Deaths summary:
+2026-04-16 14:04:19,676 - INFO -   Total deaths: 12916369042680.0
+2026-04-16 14:04:19,676 - INFO -   Outbreaks with deaths: 3722
+2026-04-16 14:04:19,677 - INFO - ==================================================
+2026-04-16 14:04:19,677 - INFO - Cleaning completed successfully!
+2026-04-16 14:04:19,677 - INFO - Output saved to: data/cleaned/idsp_clean.csv
+2026-04-16 14:04:19,677 - INFO - Disease mapping saved to: data/cleaned/disease_mapping.json

@@ -1,0 +1,463 @@
+IDSP DISEASE OUTBREAK PREDICTION SYSTEM — COMPLETE PROJECT BLUEPRINT Elite Research Architecture + Roo Code Master Prompt for VS Code Vibe Coding SECTION 1: SIMPLE EXPLANATION OF THE PROJECT What This Project Does (In Plain Language) India's government runs a program called IDSP — the Integrated Disease Surveillance Programme. Every week, hospitals, labs, and health workers across India report disease outbreaks to a central unit (CSU). The weekly reporting of outbreaks is significant, because it indicates the paradigm shift in the outbreak reporting attitude enabled by IDSP, from the traditional reluctance to report outbreaks to one that encourages outbreak reporting and response. idsp.mohfw.gov.in This creates a weekly PDF report listing every outbreak event — which disease, which state, which district, how many people got sick, how many died.
+
+CSU, IDSP receives disease outbreak reports from all the 36 States/UTs on weekly basis through its IDSP portal. Even NIL weekly reporting is mandatory. On an average around 40-50 outbreaks are reported to CSU on weekly basis. idsp.mohfw.gov.in
+
+Our project will:
+
+Automatically download and extract data from these weekly PDF reports (2012–2025) Clean and organize the raw data into a structured database Analyze historical patterns — which diseases spike in which weeks, which states are most affected Build machine learning models that learn these patterns Forecast future outbreak risk — predicting which diseases are likely to surge in upcoming weeks Generate early warning alerts — flagging dangerous situations before they escalate Explain predictions clearly — showing WHY a particular week or region is risky Display everything in a beautiful, interactive Streamlit dashboard What "Outbreak Prediction" Really Means Here:
+
+We are NOT predicting whether a brand-new, never-seen-before disease will appear. We ARE predicting whether KNOWN diseases (like Dengue, Cholera, Acute Diarrheal Disease, Measles, etc.) will see an unusual surge in upcoming weeks, based on historical weekly patterns. Think of it like weather forecasting — looking at past patterns to forecast the near future.
+
+What CAN be predicted with reasonable confidence:
+
+Weekly outbreak counts per disease (how many outbreaks expected next week) Seasonal patterns (Dengue peaks in monsoon weeks every year) Anomalous surges (this week's cases are abnormally higher than the historical norm) Relative risk scores (this week is HIGH-RISK for Cholera based on historical patterns) State-level risk (which states most likely to report outbreaks next week) What CANNOT be predicted reliably (honest limitations):
+
+Exact case counts for a specific district (too sparse/irregular at district level) Novel disease emergence (COVID-like events are unpredictable from historical data alone) Weather-driven causality (we have NO weather data per the constraints) Individual outbreak locations at block/village granularity Exact timing of peak severity within an outbreak Scientific Honesty Statement: This system is a pattern-recognition and anomaly-detection tool, not a crystal ball. It uses the best available public data to give public health officers a head start on emerging threats. Every prediction includes a confidence level and a clear explanation of what historical evidence supports it.
+
+SECTION 2: DEEP RESEARCH FINDINGS ABOUT IDSP DATA 2.1 The IDSP Website Structure The official source is: https://idsp.mohfw.gov.in/index4.php?lang=1&level=0&linkid=406&lid=3689 idsp.mohfw.gov.in
+
+This page contains an HTML table organized by YEAR, with each year listing hyperlinks to individual weekly PDF reports. Research confirmed the following inventory:
+
+Year Weeks Available IDSP PDFs Google Drive PDFs Notes 2012 52 52 0 Consistent naming: DOB2012/{N}th_wk12.pdf 2013 52 51 1 2014 52 52 0 2015 53 53 0 2016 52 52 0 Outbreak ID system introduced 2017 52 52 0 2018 52 52 0 2019 52 52 0 2020 53 52 1 COVID affected reporting 2021 52 52 0 2022 52 52 0 2023 52 35 17 Mixed hosting begins 2024 52 1 51 Almost entirely Google Drive 2025 52 39 13 Mixed 2026 8 8 0 EXCLUDED per constraints Critical observations:
+
+2012–2022 are almost entirely IDSP-hosted PDFs (safest, most reliably downloadable) 2023 is mixed (35 PDF + 17 Google Drive) 2024 is almost entirely Google Drive links (51 of 52) Total usable: ~730 weekly PDF reports across 14 years 2.2 PDF URL Patterns (Different Across Eras)
+
+Era URL Pattern Example 2012–2015 http://idsp.mohfw.gov.in/WriteReadData/DOB{YEAR}/{ordinal}_wk{YY}.pdf DOB2012/1st_wk12.pdf 2016–2018 http://idsp.mohfw.gov.in/WriteReadData/l892s/{numeric_hash}.pdf l892s/90928316461465987313.pdf 2019–2025 https://idsp.mohfw.gov.in/WriteReadData/l892s/{numeric_hash}.pdf l892s/19859808031748855005.pdf Google Drive https://drive.google.com/file/d/{FILE_ID}/view?usp=sharing Requires ID extraction idsp.mohfw.gov.in
+
+2.3 PDF Table Structure (What's Inside Each Report) Each weekly outbreak report PDF contains a table. A Unique code (outbreak ID) is assigned from 1st week of January 2016 to each outbreak in the Weekly outbreak Report for easy data storage and retrieval. The code consists of the following characters: Letter code of State/code of District/Year/Week/4-digit number for the Disease outbreak. For example, HR/ROH/2016/1/0023. idsp.mohfw.gov.in
+
+The key variables in the weekly outbreak report include the name of the state and district, the disease name, the number of cases and deaths, brief description of the actions taken, type of report (late or follow-up). pmc.ncbi.nlm.nih.gov
+
+Post-2016 format (with Outbreak ID):
+
+Column Description Example Unique ID / Outbreak ID Code like CT/DHM/2020/04/0049 State/District/Year/Week/Seq Name of State/UT Indian state or union territory Chhattisgarh Name of District District name Dhamtari Disease / Illness Disease name Acute Diarrhoeal Disease No. of Cases Integer count of affected individuals 169 No. of Deaths Integer count of deaths 0 Date of Start of Outbreak When outbreak was first detected 17-01-20 Date of Reporting When reported to IDSP 24-01-20 Current Status "Reported", "Under Surveillance", etc. Under Control Comments/Action Taken Response measures described RRT investigated... Pre-2016 format: Same columns minus the Unique ID field.
+
+2.4 Validated Data Schema This Dataset contains state, district and disease-wise cases and death reported due to outbreaks of diseases as per weekly reports under the Integrated Disease Surveillance Programme (IDSP). dataful.in The dataful.in pre-parsed version (which processed these same IDSP PDFs) confirms the clean schema has 12 columns and 28,161 rows:
+
+year : INT (2009–2025, 17 distinct values) week : INT (1–53, 53 distinct values) outbreak_starting_date : DATE (DD-MM-YYYY, 5,642 distinct, 7 missing) reporting_date : DATE (DD-MM-YYYY, 5,062 distinct, ~8,356 missing) state : STRING (40 distinct values, 35 missing) district : STRING (941 distinct values, 50 missing) disease_illness_name : STRING (246 distinct values — extreme inconsistency) status : STRING (9 variants) cases : INT (690 distinct values, 9 missing) deaths : INT (102 distinct values, 9 missing) unit : STRING ("cases in absolute number, deaths in absolute number") note : STRING (Sparse — only 43 non-null) Granularity: State, District, Disease, Year, Week. Time period: 2009–2025. Update frequency: Weekly.
+
+2.5 Diseases in IDSP Reports Majority of the reported outbreaks included those of Acute Diarrhoeal Diseases, Food Poisoning and Measles. idsp.mohfw.gov.in From the official IDSP page and P-form disease list: idsp.mohfw.gov.in
+
+Most Frequent Outbreak Diseases (>5% of all outbreaks):
+
+Acute Diarrhoeal Disease (ADD) — ~26% of all outbreaks Chickenpox — ~21% Food Poisoning — ~16% Dengue / DHF / DSS — ~13% Measles — ~6% Cholera — ~6% Moderately Frequent (1–5%): 7. Viral Hepatitis (A and E) 8. Chikungunya 9. Enteric Fever (Typhoid) 10. Malaria
+
+Full P-form surveillance list: Acute Diarrhoeal Disease, Bacillary Dysentery, Viral Hepatitis, Enteric Fever, Malaria, Dengue/DHF/DSS, Chikungunya, Acute Encephalitis Syndrome, Meningitis, Measles, Diphtheria, Pertussis, Chicken Pox, plus Fever of Unknown Origin, ARI/ILI, Pneumonia, Leptospirosis, Acute Flaccid Paralysis, and state-specific diseases. idsp.mohfw.gov.in
+
+2.6 Historical Outbreak Volume A total of 553 outbreaks were reported in 2008, 799 outbreaks in 2009, 990 outbreaks in 2010, 1675 outbreaks in 2011, 1584 outbreaks in 2012, 1964 outbreaks in 2013, 1562 in 2014 and 1935 in 2015, 2679 in 2016 and 1714 have been reported in 2017. idsp.mohfw.gov.in
+
+2.7 Data Quality Issues Discovered All models identified these critical data quality challenges:
+
+Disease name inconsistency — 246 raw variant names for ~20 actual diseases (the HARDEST cleaning problem) State name changes — Telangana formed in 2014; Ladakh as UT from 2019; J&K reorganization Missing/broken links — Some weeks have non-functional URLs Google Drive accessibility — Some links may require authentication or have expired sharing PDF format evolution — Pre-2016 and post-2016 have different column structures Merged cells in PDFs — Confuse table parsers Multi-page tables — Tables span multiple pages within a single PDF "Late reported" sections — Some PDFs have separate sections for late-reported outbreaks Zero deaths but present rows — Valid data (not missing) Sparse districts — Many districts appear only once or twice across all years 2.8 IDSP Reporting Format Context The information is collected on three specified reporting formats, namely "S" (suspected cases), "P" (presumptive cases) and "L" (laboratory confirmed cases) filled by Health Workers, Clinicians and Laboratory staff respectively. idsp.mohfw.gov.in The weekly outbreak reports are the aggregated compilation of outbreak events from these S, P, and L form submissions.
+
+SECTION 3: BEST POSSIBLE PROBLEM FRAMING 3.1 Candidate Prediction Targets — Compared
+
+Target Description Feasibility Data Support Case count forecasting Predict exact # of cases next week MEDIUM High variance, sparse Outbreak count forecasting Predict # of outbreaks next week per disease HIGH ✅ Good signal, countable Outbreak probability Predict probability of outbreak for (disease, state, week) MEDIUM-HIGH Classification; needs careful balance Anomaly detection Detect when values deviate from historical norm HIGH ✅ Statistical, no training needed Alert classification Classify risk level (Low/Medium/High/Critical) HIGH ✅ Derived from other predictions Hybrid Combine forecast + anomaly + classification HIGHEST ✅ Most robust, most complete 3.2 Problem Framing Options — Detailed Comparison Option A: Pure Time Series Regression How: Aggregate weekly outbreak counts per disease → treat as time series → forecast next N weeks Strengths: Captures trends and seasonality; produces numerical forecasts Weaknesses: Doesn't capture spatial patterns; sensitive to outliers; may overfit to noise Verdict: Good but not sufficient alone Option B: Pure Classification How: For each (disease, state, week), classify as "outbreak likely" or "no outbreak" Strengths: Direct actionable output; handles imbalanced data appropriately Weaknesses: Loses magnitude information; threshold-sensitive Verdict: Good but loses critical information Option C: Pure Anomaly Detection How: Compare current values against historical baselines; flag statistical outliers Strengths: Simple, interpretable, no training needed; works even with limited data Weaknesses: Reactive (detects anomalies after they start); doesn't forecast ahead Verdict: Necessary as component but not sufficient alone Option D: Two-Stage Hybrid (Gemini approach — Confidence: 62%) How: Stage 1: Classification (will an outbreak happen?), Stage 2: Regression (how severe?) Strengths: Handles zero-inflation well; mirrors real decision process Weaknesses: More complex to implement; errors cascade between stages Option E: Multi-Layer Hybrid ✅ (SELECTED — All models converge) How: Combine time series regression (forecast) + statistical anomaly detection (current) + risk classification (alert level) Strengths: Multiple perspectives; forecasting catches upcoming trends, anomaly detection catches current surges, classification provides actionable risk levels Weaknesses: More complex to implement Verdict: BEST — most complete, most robust, most impressive for hackathon All six models agree (100% consensus): A hybrid approach combining forecasting with anomaly detection and alert classification is the strongest framing for this data.
+
+3.3 Final Problem Framing — Three Layers
+
+Layer Task Method Layer 1: Forecasting Predict outbreak count + case count for next 1–4 weeks per disease XGBoost with lag/rolling features Layer 2: Anomaly Detection Compare current week against historical mean/std for same calendar week Z-score + Percentile thresholds Layer 3: Risk Classification Combine forecast + anomaly into 4-tier risk level Rule-based combiner Granularity: Weekly time. Per-disease for top 10–15 diseases. National-level primary, state-level secondary. Forecast horizon: 1–4 weeks ahead.
+
+Final target variable for the forecasting model:
+
+y ^ d , w
+predicted outbreak count for disease d in week w y ^​
+
+d,w​=predicted outbreak count for disease d in week w Aggregated at national level for diseases with sufficient history. State-level for visualization and secondary analysis.
+
+SECTION 4: MODEL COMPARISON AND FINAL MODEL CHOICE 4.1 Comprehensive Model Comparison Naive Baseline (Same-Week-Last-Year) In simple words: Predict next week = same week's value from last year Strengths: Strong for seasonal diseases; zero complexity Weaknesses: Cannot capture trends; breaks during anomalous years (COVID 2020–2021) Verdict: KEEP as mandatory comparison baseline ARIMA In simple words: Uses patterns from past values and past errors to predict forward Weaknesses: Cannot handle seasonality without SARIMA extension; assumes linear relationships; poor with sparse/intermittent outbreaks Verdict: SKIP (SARIMA is better) SARIMA (Seasonal ARIMA) In simple words: ARIMA plus a seasonal component (period=52 for weekly yearly cycles) Strengths: Handles yearly seasonality; well-understood mathematically statsmodels.org Weaknesses: Computational cost with period=52; needs continuous data; fixed seasonality; single-variable only Verdict: USE as statistical benchmark only Prophet (Meta/Facebook) ✅ (Supporting Role) In simple words: Automatically breaks a time series into trend + yearly seasonality + special effects. Uses Bayesian statistics facebook.github.io Strengths: Excellent with weekly data; robust to missing values; automatic yearly seasonality; provides uncertainty intervals; has built-in cross-validation diagnostics facebook.github.io Weaknesses: Cannot use complex engineered features; may overfit with very limited data; tends to oversmooth sharp outbreaks Model disagreement on Prophet's role: Grok recommends Prophet as primary model (73% confidence); all others recommend it as supporting/visualization role (65-72% confidence). Resolution: Use Prophet for trend/seasonality decomposition and visualization, but not as primary forecaster.
+
+Verdict: USE for decomposition visualization in UI + baseline comparison Random Forest In simple words: Builds hundreds of decision trees on random subsets, then averages their answers Strengths: Handles non-linear patterns; works with engineered features; provides feature importance Weaknesses: Cannot extrapolate beyond training range; doesn't inherently understand time Verdict: BENCHMARK only — XGBoost is strictly better for this task XGBoost ✅ (PRIMARY MODEL — 100% consensus across all models) In simple words: Builds decision trees one after another — each new tree specifically fixes the mistakes of the previous one. State-of-the-art for tabular data xgboost.readthedocs.io Strengths: Best for tabular data with engineered features; handles missing values natively; excellent with lag/rolling features; SHAP-compatible for explainability; fast; robust to overfitting with regularization Weaknesses: Requires careful feature engineering; cannot extrapolate trends; needs lag features for temporal patterns Why it wins on IDSP data: When the IDSP dataset is engineered into a panel format (Disease × Week × State), it becomes a rich tabular dataset — exactly XGBoost's sweet spot. Studies show gradient boosting outperforms deep learning on small-to-medium tabular epidemiological datasets. pmc.ncbi.nlm.nih.gov Verdict: ✅ PRIMARY forecasting model LSTM (Long Short-Term Memory) In simple words: A neural network with "memory" that can remember patterns over long sequences tensorflow.org Weaknesses: Needs LOTS of data (we have ~700 weekly points per disease max); overfits easily; slow to train; hard to interpret Verdict: ❌ REJECTED — insufficient data volume (all 6 models agree) GRU (Gated Recurrent Unit) In simple words: Simplified LSTM with fewer parameters tensorflow.org Verdict: ❌ REJECTED — same fundamental data volume issue as LSTM Isolation Forest (Anomaly Detection Layer) In simple words: Randomly partitions data; anomalous points are easier to "isolate" and get flagged Strengths: Unsupervised; efficient; works well with sparse data; directly answers "is this week unusual?" github.com Verdict: ✅ USE as independent anomaly detection engine (Sonnet model's recommendation, 72% confidence) 4.2 Final Architecture Decision Consensus architecture (all models agree on core, differ on details):
+
+INPUT: Cleaned IDSP Weekly Data (2012–2025) │ ┌────┴─────────────────────────────────────┐ │ │ ▼ ▼ ▼ ┌──────────┐ ┌──────────────┐ ┌───────────────────┐ │ XGBoost │ │ Isolation │ │ Statistical │ │ Forecast │ │ Forest │ │ Anomaly Detection │ │ (Lag + │ │ (Anomaly │ │ (Z-score + │ │ Features)│ │ Detection) │ │ Historical Pctl) │ │PRIMARY │ │ INDEPENDENT │ │ BASELINE │ └─────┬────┘ └─────┬────────┘ └────────┬──────────┘ │ │ │ └───────┬───────┘─────────────────────┘ ▼ ┌────────────────┐ │ CONSENSUS │ │ ALERT ENGINE │ │ (Multi-signal │ │ agreement) │ └───────┬────────┘ ▼ ┌────────────────┐ │ RISK SCORE │ │ (0–100) + │ │ ALERT LEVEL │ │ 🟢🟡🟠🔴 │ └───────┬────────┘ ▼ ┌────────────────┐ │ SHAP + Plain │ │ English │ │ Explanation │ └────────────────┘ Prophet is used ONLY for visualization — decomposition charts showing trend + seasonality for each disease in the Streamlit UI. It is NOT the primary forecaster.
+
+4.3 Why This Combination Wins XGBoost excels at learning complex interactions between engineered features (lags, rolling stats, cross-disease signals) Isolation Forest provides an unsupervised, independent anomaly check shap.readthedocs.io Statistical anomaly detection provides a model-free safety net Consensus alerting — requiring multiple signals to agree reduces false alarms SHAP provides native XGBoost explainability For a hackathon: shows breadth (multiple approaches) AND depth (each well-implemented) SECTION 5: TRAINING, TESTING, AND VALIDATION STRATEGY 5.1 Why Random Split is WRONG (Critical Concept) In time series data, observations are NOT independent. Week 10's cases influence Week 11's. If we randomly split, the model might train on Week 40 while testing on Week 30 — that's seeing the future during training (data leakage). This gives artificially inflated scores.
+
+Iron rule: Training data must ALWAYS come BEFORE test data in time.
+
+5.2 Time-Based Splitting Strategy Model disagreement on exact split years:
+
+Model Train Validation Test Confidence Opus 2012–2022 2023 2024–2025 68% Sonnet 2012–2022 2023 2024–2025 72% Gemini 2012–2021 2022–2023 2024–2025 63% GPT-5.3 2012–2022 2023–2024 2025 58% Grok 2012–2022 2023 2024–2025 72% Qwen 2012–2020 2021–2022 2023–2025 63% Resolution (majority consensus): Use the Opus/Sonnet/Grok split:
+
+Timeline: 2012 ────────────────────────────────── 2025 │ │ │ TRAINING SET │ VAL │ TEST SET │ │ 2012 W1 to │ 2023 │ 2024 W1 │ │ 2022 W52 │ all │ to 2025 W52│ │ (~572 weeks) │(~52w) │ (~104 wks) │ Training: 2012 Week 1 → 2022 Week 52 (~11 years, ~572 weeks) Validation: 2023 all weeks (~52 weeks) — used for hyperparameter tuning Test: 2024–2025 (~104 weeks) — NEVER touched until final evaluation 2026 data: Completely excluded 5.3 Walk-Forward Validation (Most Robust)
+
+Fold 1: Train [2012–2017] → Validate [2018] Fold 2: Train [2012–2018] → Validate [2019] Fold 3: Train [2012–2019] → Validate [2020] Fold 4: Train [2012–2020] → Validate [2021] Fold 5: Train [2012–2021] → Validate [2022] Each fold expands the training window while testing on the next unseen year. This simulates real deployment. Time-series split utilities are explicitly available in scikit-learn. scikit-learn.org
+
+5.4 Evaluation Metrics For Forecasting (Regression):
+
+Metric Purpose Priority MAE (Mean Absolute Error) Average error in same units as outbreak counts PRIMARY ✅ RMSE Penalizes large misses more heavily Secondary MAPE Percentage-based comparison across diseases Supplementary (only where counts > 0) For Alert Quality (Classification):
+
+Metric Purpose Priority Recall (for High/Critical) Of all real outbreaks, how many did we catch? PRIMARY ✅ Precision Of all alerts raised, how many were real? Secondary F1 Score Balance of precision and recall Summary False Alarm Rate % of unnecessary alerts User trust metric All models agree: In public health surveillance, recall is more important than precision. Missing a real outbreak (false negative) can cost lives. A false alarm (false positive) only wastes preparedness resources temporarily. Target Recall ≥ 0.80 even if precision drops to 0.60.
+
+5.5 Data Leakage Prevention Checklist ✅ All lag features use ONLY past data (lag_1 = last week, not next week) ✅ Rolling windows computed backward ONLY ✅ Train/val/test respects strict time ordering ✅ Historical baselines computed from training years only ✅ No future information encoded in features ✅ Feature scaling (if used) fitted on training data, applied to test ✅ Target variable NEVER used as a feature SECTION 6: OUTBREAK ALERT STRATEGY 6.1 Four-Tier Alert System Model disagreement on number of tiers: Sonnet proposes 3 levels, all others propose 4. Resolution: Use 4 tiers (majority consensus, 83%) for finer granularity.
+
+Level Color Trigger (ANY condition met) NORMAL 🟢 #2ECC71 All within P75, Z<1.0, Forecast ≤ historical mean WATCH 🟡 #F39C12 Exceeds P75, Z 1.0–1.5, OR Forecast >1.5× mean WARNING 🟠 #E67E22 Exceeds P90, Z 1.5–2.0, OR Forecast >2× mean, OR deaths>0 ALERT 🔴 #E74C3C Exceeds P95, Z>2.0, OR Forecast >3× mean, OR Isolation Forest anomaly confirmed + multi-signal agreement 6.2 Multi-Signal Consensus Logic python
+
+def compute_alert_level(predicted_count, historical_mean, historical_std, anomaly_score, trend_slope, consecutive_rising_weeks):
+
+
+
+z_score = (predicted_count - historical_mean) / (historical_std + 0.001)
+ratio = predicted_count / (historical_mean + 0.001)
+
+# Level 3 — ALERT (Red)
+if (ratio > 3.0 and anomaly_score > 0.75 and consecutive_rising_weeks >= 3):
+    return 3, "ALERT", high_confidence
+
+# Level 2 — WARNING (Orange)
+elif (ratio > 2.0 and (anomaly_score > 0.65 or z_score > 1.5)):
+    return 2, "WARNING", medium_confidence
+
+# Level 1 — WATCH (Yellow)
+elif (ratio > 1.5 or anomaly_score > 0.55 or z_score > 1.0):
+    return 1, "WATCH", lower_confidence
+
+# Level 0 — NORMAL (Green)
+else:
+    return 0, "NORMAL", high_confidence
+6.3 Human-Readable Alert Message Example ⚠️ DENGUE — WARNING (Level 2) | Tamil Nadu | Week 35 of 2024
+
+The model predicts 14 dengue outbreaks this week — 2.4× higher than the historical average of 5.8 outbreaks for this week.
+
+The anomaly detection system independently flagged this week as statistically unusual (score: 0.71 / 1.0).
+
+Top driving factors:
+
+Last week's dengue count was already 40% above normal The 4-week rolling trend has been rising consistently since Week 31 Week 35 is historically a peak dengue week (monsoon season) Confidence: 78% | Alert generated at 2024-09-01
+
+6.4 False Alarm Reduction Consensus requirement: Both XGBoost AND Isolation Forest/statistical check must agree for Warning/Alert levels Persistence filter: Require 2+ consecutive elevated weeks before issuing Red alerts Minimum case threshold: Don't alert on diseases with fewer than 2 total historical outbreaks Seasonal adjustment: Known seasonal peaks (e.g., dengue in monsoon) are normal, not anomalies — adjust baselines accordingly SECTION 7: STREAMLIT UI STRATEGY 7.1 Design Philosophy The app is designed for two audiences simultaneously:
+
+Judges who want to see something impressive, working, and visually appealing Policymakers who need it to be simple and actionable Use Google Stitch for UI inspiration (layout polish, spacing, typography hierarchy). stitch.withgoogle.com The visual design takes inspiration from public health dashboards (WHO, CDC) — clean sidebar, vibrant color-coded alerts, clear typography, and storytelling through data. Use Plotly for all charts (interactive, responsive, consistent theme). streamlit.io Streamlit supports multipage architecture, tabs, caching, and layouts. docs.streamlit.io +1 Note: all tab content renders unless conditionally handled. docs.streamlit.io
+
+7.2 Seven-Tab Architecture
+
+Tab Icon Purpose Dashboard 🏠 Instant snapshot: key metrics, trend chart, top diseases/states, active alerts Disease Trends 📊 Deep-dive per disease: time series, seasonal heatmap, year comparison Forecast & Risk 🔮 Forward-looking: forecast charts, prediction table, risk gauges Alert Center 🚨 Actionable: alert cards, timeline heatmap, historical accuracy Regional View 🗺️ Geographic: state comparison, drill-down, disease composition Model Insights 🧠 Explainability: SHAP plots, feature importance, model performance Data & Download 📋 Browse raw data: interactive table, filters, summary stats, CSV export 7.3 Dashboard Tab — Detailed Layout
+
+Row 1: [4 metric cards] Total outbreaks | Active alerts | Top disease | States reporting Row 2: [Full width] National outbreak trend (stacked area, last 52 weeks) Row 3: [2 columns] Left: Top 5 diseases bar | Right: Top 5 states bar Row 4: [Full width] Active alert summary cards (colored by severity) Row 5: [Full width] Seasonal heatmap: Disease × Week intensity 7.4 Visual Design System python
+
+Color palette
+COLORS = { "primary": "#1A73E8", # Blue — chart lines, primary buttons "danger": "#E74C3C", # Red — emergency alerts "warning": "#E67E22", # Orange — level 2 alerts "watch": "#F39C12", # Yellow — watch level "safe": "#2ECC71", # Green — normal "background": "#F0F2F6", # Light gray-blue "surface": "#FFFFFF", # Card backgrounds "text": "#2C3E50", # Primary text "muted": "#7F8C8D", # Secondary text } SECTION 8: DOCUMENTATION STRATEGY 8.1 text.md — Living Technical Diary Structure: 13+ major sections covering every phase of the project. Updated after EVERY file completion.
+
+Must include:
+
+Project Overview (plain language) Data Source Description (IDSP website structure, PDF format, table columns) Data Extraction Journey (what worked, what failed, how many extracted) Data Cleaning Decisions (disease name mapping, state normalization, date parsing) Feature Engineering Explained (one paragraph per feature, leakage prevention) Model Exploration Log (what was tried, what was rejected, why) Training and Results (metrics, confusion matrix, walk-forward results) Alert System Design (thresholds, consensus logic, false alarm controls) Streamlit App Architecture (what each tab contains and why) Error Log (every bug encountered and how it was fixed) How to Run the Project (step-by-step instructions) Limitations and Future Work (honest assessment) File Structure Explanation Writing standard: Write as if explaining to an intelligent person who has never heard of machine learning. No jargon without explanation. No summaries — every decision is explained in full.
+
+8.2 ppt.md — Hackathon Presentation Blueprint Structure: 10–13 slides with detailed content notes:
+
+Slide Title Key Content 1 Title + Impact "Predicting Outbreaks Before They Strike" 2 The Problem 40-50 outbreaks happen every week; detection is delayed 3 The Data Source IDSP official data, 12-column schema, 2012-2025 4 The Pipeline PDF → Extract → Clean → Features → Model → Alert 5 The Models Comparison table, why XGBoost won 6 Seasonal Intelligence Heatmap showing "Dengue ALWAYS spikes in weeks 35-42" 7 Forecast Demo Chart with confidence band 8 Alert Demo Alert card with SHAP explanation 9 Explainability "Not a black box — a decision support tool" 10 Impact Who uses it, zero additional data cost 11 Limitations Honest about what system cannot do 12 Thank You Links, team, Q&A SECTION 9: FULL ROO CODE MASTER PROMPT The following is the complete, copy-paste-ready prompt for Roo Code in VS Code:
+
+================================================================================ ROO CODE MASTER PROMPT — IDSP DISEASE OUTBREAK PREDICTION SYSTEM HACKATHON PROJECT — DO NOT DEVIATE FROM THESE INSTRUCTIONS
+You are an elite senior ML engineer and data scientist. You are building a complete, production-quality, hackathon-winning disease outbreak prediction system. This is not a toy project. Every decision must be justified, every file must work, and every piece of code must be clean and correct.
+
+================================================================================ ABSOLUTE NON-NEGOTIABLE CONSTRAINTS
+Data source: ONLY IDSP weekly reports from: https://idsp.mohfw.gov.in/index4.php?lang=1&level=0&linkid=406&lid=3689
+Year range: 2012 to 2025 ONLY. DO NOT download, touch, or reference 2026 data at all, even if it appears on the IDSP page. Add this check at the beginning of every function that takes a year parameter: assert year <= 2025, f"Year {year} exceeds maximum allowed year (2025)"
+No external datasets of any kind. No weather. No demographics. No WHO. No Johns Hopkins. No mobility data. Nothing. Only IDSP.
+Frontend: Streamlit only. No Flask. No FastAPI. No React. No backend server. Everything runs from app.py via streamlit run app.py.
+All code must be clean, modular, importable, and reproducible. Set random_state=42 everywhere. Set numpy random seed at start.
+You MUST maintain text.md as a living project diary throughout all steps.
+You MUST maintain ppt.md as a hackathon presentation guide.
+================================================================================ RESEARCH FIRST — BEFORE WRITING ONE LINE OF CODE
+Before writing any code, you must:
+
+A) Read and understand the IDSP website structure. The weekly reports are hosted as PDFs. The URL patterns differ by year:
+
+2012–2015: idsp.mohfw.gov.in/WriteReadData/DOB{YEAR}/{N}th_wk{YY}.pdf
+2016–2019: idsp.mohfw.gov.in/WriteReadData/l892s/{digits}.pdf
+2020–2025: mix of IDSP PDFs and Google Drive links
+The weekly page (the URL above) contains an HTML table with all links. Parse it first. Do not hardcode URLs without inspection.
+
+B) Understand the data schema from the PDFs. The PDFs contain tables with these approximate columns:
+
+S.No / Outbreak ID (post-2016: StateCode/DistCode/Year/Week/Seq)
+State/UT
+District
+Disease/Illness Name
+No. of Cases
+No. of Deaths
+Outbreak Start Date
+Reporting Date
+Current Status (Reported / Follow Up / Late / Under Control)
+Comments/Action Taken
+The format is NOT identical across all years. Older PDFs (2012–2015) may have different column arrangements. Build a flexible extractor.
+
+C) Understand that disease name normalization is the HARDEST cleaning problem. The same disease appears under 246+ different raw names. Example:
+
+"ADD" = "Acute Diarrhea" = "Acute Diarrhoeal Disease" = "AW Diarrhoea" Write a comprehensive mapping dictionary.
+D) Understand that some 2024 and 2025 weeks are on Google Drive. For "gdrive" URLs: parse the Google Drive file ID from the URL and use gdown.download() or direct export links. If gdown fails, log the failure and skip gracefully.
+
+================================================================================ EXACT PROJECT FOLDER STRUCTURE — CREATE ALL OF THESE
+idsp_surveillance/ ├── app.py # Main Streamlit application ├── requirements.txt # All Python dependencies ├── .streamlit/ │ └── config.toml # Streamlit theme config ├── text.md # LIVING project diary — update continuously ├── ppt.md # Hackathon presentation slide guide ├── README.md # Quick start instructions ├── data/ │ ├── raw/ # Downloaded PDFs organized by year │ │ ├── 2012/ ... 2025/ │ ├── extracted/ │ │ ├── raw_extracted.csv # Extracted from PDFs, no cleaning │ │ └── extraction_log.json # Which PDFs succeeded/failed │ ├── cleaned/ │ │ ├── idsp_clean.csv # Cleaned, normalized, deduplicated │ │ └── disease_mapping.json # Disease name normalization map │ └── processed/ │ └── features.csv # Feature-engineered dataset ├── src/ │ ├── init.py │ ├── scraper.py # Download PDFs and parse index page │ ├── extractor.py # Extract tables from PDFs │ ├── cleaner.py # Clean and normalize data │ ├── features.py # Feature engineering │ ├── models.py # XGBoost + Isolation Forest │ ├── alerts.py # Alert generation logic │ ├── explainability.py # SHAP and feature importance │ └── visualizations.py # All Plotly chart builders ├── models/ │ ├── xgb_model.pkl # Trained XGBoost model │ ├── iforest_model.pkl # Trained Isolation Forest │ └── model_metadata.json # Training details and metrics ├── logs/ │ ├── download.log │ ├── extraction.log │ └── pipeline.log └── tests/ ├── test_scraper.py ├── test_extractor.py ├── test_cleaner.py ├── test_features.py └── test_models.py
+
+================================================================================ STEP-BY-STEP BUILD INSTRUCTIONS
+Follow these steps in EXACT ORDER. Do not skip ahead. Complete each step fully before moving to the next. After EVERY file is completed, do a full line-by-line review (described at the end of this prompt).
+
+STEP 1: requirements.txt
+Create requirements.txt with these dependencies:
+
+streamlit>=1.32.0 pandas>=2.0.0 numpy>=1.24.0 requests>=2.31.0 beautifulsoup4>=4.12.0 pdfplumber>=0.10.0 xgboost>=2.0.0 scikit-learn>=1.3.0 prophet>=1.1.5 shap>=0.44.0 plotly>=5.18.0 gdown>=5.1.0 python-dateutil>=2.8.0 tqdm>=4.66.0 joblib>=1.3.0 scipy>=1.11.0 matplotlib>=3.8.0 seaborn>=0.13.0
+
+STEP 2: .streamlit/config.toml
+[theme] primaryColor = "#1A73E8" backgroundColor = "#F0F2F6" secondaryBackgroundColor = "#FFFFFF" textColor = "#2C3E50" font = "sans serif"
+
+[server] maxUploadSize = 200
+
+[browser] gatherUsageStats = false
+
+STEP 3: src/scraper.py
+Download all IDSP weekly PDFs from the website for years 2012 to 2025.
+
+FUNCTION: get_all_pdf_links(base_url, year_start=2012, year_end=2025)
+
+Use requests + BeautifulSoup to fetch the IDSP weekly page
+Parse the HTML table to extract all year-week-URL combinations
+DO NOT include 2026 data under any circumstances
+Tag each link type: "direct" or "gdrive"
+Log all extracted links
+FUNCTION: download_pdf(url, save_path, link_type="direct", retries=3)
+
+For "direct" URLs: use requests.get() with timeout=30, headers={"User-Agent": "Mozilla/5.0"}, stream=True
+For "gdrive" URLs: extract file ID via regex, use gdown.download()
+Implement retry logic with 2-second waits between attempts
+If all retries fail, log failure and continue (never crash pipeline)
+Skip files that already exist (check before downloading)
+Verify file size > 5KB (smaller likely means error page)
+FUNCTION: download_all_pdfs(year_start=2012, year_end=2025)
+
+Calls get_all_pdf_links(), then download_pdf() for each
+Saves to data/raw/{year}/week_{week:02d}.pdf
+Returns summary dict: {year: {week: "success"/"failed"/"skipped"}}
+Saves summary to data/extracted/extraction_log.json
+ERROR HANDLING:
+
+Never let a single HTTP error crash the pipeline
+Detect redirects to error pages and log them
+Show tqdm progress bar during bulk downloads
+STEP 4: src/extractor.py
+Extract tables from downloaded PDFs to create raw_extracted.csv.
+
+FUNCTION: extract_with_pdfplumber(pdf_path, year, week)
+
+Open PDF with pdfplumber
+For each page, extract tables using page.extract_table()
+Identify header row dynamically by searching for keywords like "State", "District", "Disease", "Cases" in the first few rows
+Use flexible column detection — DO NOT assume fixed positions: known_headers = { "state": ["state", "states", "state/ut", "state/ ut"], "district": ["district", "dist.", "districts"], "disease": ["disease", "illness", "disease/illness"], "cases": ["cases", "affected", "no. of cases"], "deaths": ["deaths", "died", "no. of deaths"], }
+Handle multi-page tables (header may only appear on page 1)
+Return list of dicts with raw values, plus year and week columns
+FUNCTION: extract_all_pdfs(year_start=2012, year_end=2025)
+
+Loop through all downloaded PDFs
+Call extract function for each
+Save to data/extracted/raw_extracted.csv
+Log extraction stats per year
+STEP 5: src/cleaner.py
+Transform raw_extracted.csv into idsp_clean.csv.
+
+THE MOST CRITICAL PART — DISEASE NAME NORMALIZATION:
+
+Create DISEASE_MAPPING dictionary consolidating 246+ raw names into ~20 standard categories. Include ALL of these (and more as discovered):
+
+DISEASE_MAPPING = { "add": "Acute Diarrheal Disease", "acute diarrhoeal disease": "Acute Diarrheal Disease", "acute diarrheal disease": "Acute Diarrheal Disease", "acute diarrhoea": "Acute Diarrheal Disease", "acute diarrhea": "Acute Diarrheal Disease", "gastroenteritis": "Acute Diarrheal Disease", "acute gastroenteritis": "Acute Diarrheal Disease", "dengue": "Dengue", "dengue fever": "Dengue", "suspected dengue": "Dengue", "dhf": "Dengue", "food poisoning": "Food Poisoning", "suspected food poisoning": "Food Poisoning", "chickenpox": "Chickenpox", "chicken pox": "Chickenpox", "varicella": "Chickenpox", "measles": "Measles", "suspected measles": "Measles", "cholera": "Cholera", "suspected cholera": "Cholera", "malaria": "Malaria", "typhoid": "Typhoid", "enteric fever": "Typhoid", "hepatitis a": "Hepatitis", "hepatitis e": "Hepatitis", "hepatitis a and e": "Hepatitis", "viral hepatitis": "Hepatitis", "jaundice": "Hepatitis", "chikungunya": "Chikungunya", "acute encephalitis syndrome": "Encephalitis", "aes": "Encephalitis", "japanese encephalitis": "Encephalitis", "scrub typhus": "Scrub Typhus", "leptospirosis": "Leptospirosis", "h1n1": "Influenza", "influenza": "Influenza", "mumps": "Mumps", "diphtheria": "Diphtheria", "anthrax": "Anthrax", # Anything not matching above → "Other" }
+
+Also create STATE_MAPPING for normalizing 40+ state name variants.
+
+CLEANING FUNCTIONS:
+
+normalize_disease_name(raw_name): lowercase, strip, lookup → never NaN
+clean_cases(raw_value): handle "45+", "~100", commas, non-numeric chars
+clean_date(raw_value, year, week): try multiple date formats, fallback to ISO week date reconstruction
+deduplicate(df): handle "Follow Up"/"Late" status records
+FUNCTION: clean_all(input_path, output_path)
+
+Apply all cleaning functions
+Remove rows where cases AND deaths are both 0 or NaN
+Save to idsp_clean.csv
+Print cleaning summary
+STEP 6: src/features.py
+Build feature matrix from idsp_clean.csv.
+
+AGGREGATION: First aggregate to national level — sum of outbreak counts per disease per week across all of India. State level as secondary.
+
+FEATURE ENGINEERING PIPELINE:
+
+TEMPORAL IDENTITY (no leakage risk):
+
+year, week, week_sin = sin(2π × week/52), week_cos = cos(2π × week/52)
+month, quarter, is_monsoon (week 22-38), is_post_monsoon (week 39-47)
+years_from_start = year - 2012
+LAG FEATURES (using ONLY past data via shift()):
+
+cases_lag_1 through cases_lag_4, cases_lag_8, cases_lag_12, cases_lag_52
+deaths_lag_1, deaths_lag_4
+ROLLING STATISTICS (past window only):
+
+rolling_mean_4, rolling_mean_8, rolling_mean_12
+rolling_std_4, rolling_std_8
+rolling_max_4, rolling_min_4, rolling_sum_4
+TREND FEATURES:
+
+trend_slope_4: linear regression slope over past 4 weeks
+trend_slope_8: over past 8 weeks
+week_over_week_change: (lag1 - lag2) / (lag2 + 1)
+momentum_4: rolling_mean_4 / (rolling_mean_8 + 0.001)
+HISTORICAL BASELINE:
+
+hist_mean_same_week: mean for this disease in this week across past years
+hist_std_same_week: std deviation for same
+z_score_vs_hist: (lag1 - hist_mean) / (hist_std + 0.001)
+ratio_vs_hist: lag1 / (hist_mean + 0.001)
+hist_max_same_week: maximum ever for this disease in this week
+CRITICAL: All features computed with shift() to avoid leakage. Drop rows where lag features are NaN (first 52 rows per disease). Save to data/processed/features.csv
+
+STEP 7: src/models.py
+MODEL 1: XGBoost Count Forecaster
+
+FUNCTION: train_xgboost(features_df, train_end_year=2022, val_year=2023) Parameters: n_estimators=500, max_depth=5, learning_rate=0.05, subsample=0.8, colsample_bytree=0.8, min_child_weight=3, gamma=0.1, reg_alpha=0.1, reg_lambda=1.0, objective="reg:squarederror", random_state=42, early_stopping_rounds=50 Split: train: year <= 2022, val: year == 2023, test: year >= 2024 Evaluate: MAE, RMSE, MAPE on test set. Save to models/xgb_model.pkl
+
+WALK-FORWARD CROSS-VALIDATION: 5 expanding window folds (train up to year N, validate on year N+1) Report mean MAE across folds.
+
+PREDICTION INTERVALS: Train additional quantile regression models (alpha=0.05 and 0.95) for lower/upper bounds.
+
+MODEL 2: Isolation Forest Anomaly Detector
+
+FUNCTION: train_isolation_forest(features_df, contamination=0.05) Features: rolling_mean_4, rolling_std_4, z_score_vs_hist, ratio_vs_hist, momentum_4, cases_lag_1, cases_lag_4, hist_mean_same_week, trend_slope_4 Train IsolationForest(n_estimators=200, contamination=0.05, random_state=42) Save to models/iforest_model.pkl
+
+COMBINED EVALUATION: For test period, compute precision/recall/F1 for alert detection using retrospective "genuine outbreak" labels (observed > 2× historical mean). Save to models/model_metadata.json.
+
+STEP 8: src/alerts.py
+FUNCTION: compute_alert_level(predicted_count, historical_mean, anomaly_score, trend_slope, hist_std, consecutive_rising_weeks) Returns: (alert_level: int [0-3], reason: str, confidence: float)
+
+Logic: Use the 4-tier system defined in research. Level 0 (Normal), Level 1 (Watch), Level 2 (Warning), Level 3 (Alert).
+
+FUNCTION: generate_alert_message(disease, state, week, year, alert_level, predicted_count, historical_mean, anomaly_score, top_shap_features, confidence) Generate human-readable alert message with:
+
+Disease name, location, timeframe
+Predicted vs historical comparison
+Anomaly detection status
+Top driving factors from SHAP
+Confidence level
+Recommended action
+STEP 9: src/explainability.py
+FUNCTION: compute_shap_values(model, X, feature_names)
+
+Use shap.TreeExplainer(model)
+Return SHAP values array
+FUNCTION: shap_to_plain_english(feature_name, shap_value, feature_value) Convert SHAP to human-readable text:
+
+cases_lag_1 with shap=+2.3 → "Last week had 12 outbreaks, pushing prediction higher"
+z_score_vs_hist with shap=+3.1 → "Last week was 2.4 standard deviations above the historical mean for this week"
+FUNCTION: get_global_feature_importance(model, feature_names)
+
+Return DataFrame with feature_name, importance, description
+STEP 10: src/visualizations.py
+ALL charts use plotly.graph_objects or plotly.express. ALL charts use template="plotly_white" for clean look. Colors: Primary blue=#1A73E8, Alert red=#E74C3C, Warning orange=#E67E22, Watch yellow=#F39C12, Safe green=#2ECC71.
+
+Implement these functions:
+
+plot_disease_trend(df, disease_name, state="All India")
+plot_seasonal_heatmap(df, top_diseases=10)
+plot_forecast(historical_df, forecast_df, lower_df, upper_df, disease)
+plot_shap_summary(shap_values_df, feature_names)
+plot_alert_history(alert_history_df)
+plot_walk_forward_cv(cv_results)
+plot_state_comparison(df, disease)
+plot_outbreak_distribution(df, disease)
+STEP 11: app.py — THE STREAMLIT APPLICATION
+STRUCTURE:
+
+Import from src/ modules for all logic
+Cache all expensive computations using @st.cache_data/@st.cache_resource
+TOP-LEVEL SETUP: st.set_page_config( page_title="IDSP Outbreak Intelligence", page_icon="🦠", layout="wide", initial_sidebar_state="expanded" )
+
+SIDEBAR:
+
+App title with custom styling
+Global filters: Disease selector, State selector, Year range slider
+Data freshness indicator
+Disclaimer text
+MAIN TABS (7 tabs via st.tabs()):
+
+🏠 Dashboard — KPI cards, trend chart, top diseases, active alerts
+📈 Disease Trends — Per-disease time series, seasonal pattern, year comparison
+🔮 Forecast & Risk — Forecast with confidence band, risk gauge, metrics
+🚨 Alerts — Alert cards colored by severity, alert history, performance
+🗺️ Regional View — State comparison, disease breakdown, district table
+🧠 Model Insights — SHAP plots, feature importance, walk-forward chart
+📋 Data & Download — Searchable data table, CSV download, methodology
+The app MUST work in two modes: Mode A: With data already extracted (loads from CSV files) Mode B: Without data yet (shows setup instructions, not crash)
+
+STEP 12: text.md and ppt.md — MAINTAINED THROUGHOUT
+text.md: Update after EVERY step with what was done, why, any errors, and how they were fixed. 13+ sections as specified in research.
+
+ppt.md: 10-12 slide plan with exact content, visuals, talking points.
+
+================================================================================ LINE-BY-LINE CODE REVIEW PROTOCOL (MANDATORY)
+AFTER COMPLETING EVERY SINGLE FILE, you must review:
+
+SELF-REVIEW CHECKLIST: □ Every function has type hints and docstring □ All imports at top of file □ No undefined variables □ File paths use os.path.join() (never string concatenation) □ All DataFrames checked for empty before processing □ All divisions protected against divide-by-zero (epsilon) □ Try/except around every I/O operation □ Code handles NaN values in every column □ No hardcoded paths that should be configurable □ No magic numbers — named constants □ No data leakage in feature engineering □ Year 2026 excluded from all processing □ All tqdm progress bars properly closed □ Streamlit app works when NO data has been downloaded yet
+
+CROSS-FILE REVIEW (after every new file): □ Column names match between all files that share data □ Function signatures match between caller and callee □ File paths written in one file match paths read in another □ Model save paths match model load paths □ All required imports present □ No circular imports
+
+================================================================================ EXECUTION ORDER — DO NOT DEVIATE
+requirements.txt
+.streamlit/config.toml
+README.md
+text.md (start — add content progressively)
+ppt.md (start — add content progressively)
+src/init.py
+src/scraper.py → REVIEW → update text.md
+src/extractor.py → REVIEW → update text.md
+src/cleaner.py → REVIEW → update text.md
+src/features.py → REVIEW → update text.md
+src/models.py → REVIEW → update text.md
+src/alerts.py → REVIEW → update text.md
+src/explainability.py → REVIEW → update text.md
+src/visualizations.py → REVIEW → update text.md
+app.py → REVIEW → update text.md
+tests/ (all test files) → REVIEW
+Final full-project review of ALL files
+Update ppt.md with final screenshots and performance numbers
+Final README.md with complete instructions
+================================================================================ HANDLING THE HARDEST CHALLENGES
+CHALLENGE 1: Google Drive Links for 2024-2025 Data
+
+Detect if URL contains "drive.google.com"
+Extract file ID: re.search(r'/d/([a-zA-Z0-9_-]+)', url)
+Use gdown: gdown.download(f"https://drive.google.com/uc?id={file_id}", output_path, quiet=False)
+If gdown fails, log and skip
+CHALLENGE 2: Inconsistent PDF Formats Across 13 Years
+
+Detect header row dynamically (never assume fixed positions)
+If fewer than 4 columns detected, log and skip the PDF page
+Try pdfplumber first; if < 3 rows returned, try text extraction + regex
+CHALLENGE 3: True Zeros vs Missing Data
+
+After extracting, create complete week index (all 52 weeks per year)
+If week missing from extraction but PDF download succeeded → fill with 0
+If week missing because PDF download failed → fill with NaN
+Treat NaN and 0 differently in feature engineering
+CHALLENGE 4: Rare Diseases
+
+Only build forecasting models for diseases with >= 100 total events
+For rare diseases, show only historical counts and anomaly detection
+Don't claim to predict what cannot be reliably predicted
+CHALLENGE 5: App Performance
+
+@st.cache_data on all data loading functions
+@st.cache_resource on all model loading functions
+Pre-compute forecasts during pipeline run, save to CSV
+Use lazy loading for state-level details
+================================================================================ ADDITIONAL CRITICAL RULES
+NEVER use placeholder code like "# TODO: implement this"
+NEVER leave unused imports
+NEVER process a year that is 2026 or later
+The app must run from a single command: streamlit run app.py
+Write code for Python 3.9+ compatibility
+Comment every non-obvious line
+All model training must be reproducible (random_state=42 everywhere)
+================================================================================ END OF ROO CODE MASTER PROMPT
+SECTION 10: FINAL DECISION SUMMARY Complete Architecture Decision Record
+
+Decision Chosen Confidence Key Justification Data source IDSP weekly PDFs 2012–2025 100% Only legal source; verified 14-year coverage Primary extractor pdfplumber + regex fallback 90% Best for text-based PDFs with tables Google Drive handling gdown with graceful skip 85% Too much 2024-2025 data on Drive to skip entirely Problem framing Hybrid: Forecast + Anomaly + Alert 100% All 6 models agree this is strongest Primary ML model XGBoost 100% Unanimous across all 6 models — best for tabular time series Anomaly detector Isolation Forest + Z-score 88% Unsupervised, independent check Prophet role Visualization decomposition only 72% Good for trend/seasonality charts, not primary forecaster LSTM/GRU ❌ Rejected 100% All models agree: insufficient data volume Alert levels 4-tier (Normal/Watch/Warning/Alert) 83% Finer granularity than 3-tier; policy-friendly Alert trigger Consensus (2+ signals must agree) 95% Reduces false alarms; builds trust Explainability SHAP (TreeExplainer) 95% Native XGBoost support; produces clear visuals Time split Train 2012-2022, Val 2023, Test 2024-2025 72% Majority consensus across models Validation Walk-forward expanding window 100% Only scientifically valid time series approach Frontend Streamlit, 7 tabs, Plotly charts 95% Fast hackathon development; interactive; professional Most important metric Recall for High/Critical alerts 100% Missing outbreaks is worse than false alarms What Makes This Hackathon-Winning Scientific honesty: Clearly states what it can and cannot predict Multi-layer intelligence: Two independent models must agree before alerting Explainability: Every alert comes with SHAP-backed explanation in plain English Data integrity: 100% IDSP data, no enrichment, no leakage, no 2026 data Visual richness: 7 tabs, 8+ chart types, color-coded alerts, interactive Real-world utility: Maps directly to how IDSP actually operates Technical depth: Walk-forward validation, quantile regression, SHAP, consensus alerting A Final Note on Scientific Honesty IDSP data represents reported outbreak events, not total population-level disease incidence. A prediction of "14 dengue outbreaks next week" means "14 separate outbreak clusters are predicted to be reported to IDSP," not "14 dengue cases." This distinction must be clearly stated in text.md, ppt.md, and the Streamlit app's disclaimer section. pmc.ncbi.nlm.nih.gov
+
+The system is built to be a decision support tool for early warning — not a clinical prediction system. It uses the best available public data to give public health officers a head start on emerging threats. That is a genuinely valuable contribution, and it is what the hackathon presentation must communicate with confidence.
